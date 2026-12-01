@@ -5,146 +5,155 @@ title: AI 每日资讯
 
 每天一条 AI 早报，一个文件存一天。
 
-**往期：** 2026-11-30（本期） · [2026-11-29](digests/2026-11-29.html) · [2026-11-28](digests/2026-11-28.html) · [2026-11-27](digests/2026-11-27.html) · [2026-11-26](digests/2026-11-26.html) · [2026-11-25](digests/2026-11-25.html) · [2026-11-24](digests/2026-11-24.html) · [2026-11-23](digests/2026-11-23.html) · [2026-11-22](digests/2026-11-22.html) · [2026-11-21](digests/2026-11-21.html) · [2026-11-20](digests/2026-11-20.html) · [2026-11-19](digests/2026-11-19.html) · [2026-11-18](digests/2026-11-18.html) · [2026-11-17](digests/2026-11-17.html) · [2026-11-16](digests/2026-11-16.html) · [2026-11-15](digests/2026-11-15.html) · [2026-11-14](digests/2026-11-14.html) · [2026-11-13](digests/2026-11-13.html) · [2026-11-12](digests/2026-11-12.html) · [2026-11-11](digests/2026-11-11.html) · [2026-11-10](digests/2026-11-10.html) · [2026-11-09](digests/2026-11-09.html) · [2026-11-08](digests/2026-11-08.html) · [2026-11-07](digests/2026-11-07.html) · [2026-11-06](digests/2026-11-06.html) · [2026-11-05](digests/2026-11-05.html) · [2026-11-04](digests/2026-11-04.html) · [2026-11-03](digests/2026-11-03.html) · [2026-11-02](digests/2026-11-02.html) · [2026-11-01](digests/2026-11-01.html) · [2026-10-31](digests/2026-10-31.html) · [2026-10-30](digests/2026-10-30.html) · [2026-10-29](digests/2026-10-29.html) · [2026-10-28](digests/2026-10-28.html) · [2026-10-27](digests/2026-10-27.html) · [2026-10-26](digests/2026-10-26.html) · [2026-10-25](digests/2026-10-25.html) · [2026-10-24](digests/2026-10-24.html) · [2026-10-23](digests/2026-10-23.html) · [2026-10-22](digests/2026-10-22.html) · [2026-10-21](digests/2026-10-21.html) · [2026-10-20](digests/2026-10-20.html) · [2026-10-19](digests/2026-10-19.html) · [2026-10-18](digests/2026-10-18.html) · [2026-10-17](digests/2026-10-17.html) · [2026-10-16](digests/2026-10-16.html) · [2026-10-15](digests/2026-10-15.html) · [2026-10-14](digests/2026-10-14.html)
+**往期：** 2026-12-01（本期） · [2026-11-30](digests/2026-11-30.html) · [2026-11-29](digests/2026-11-29.html) · [2026-11-28](digests/2026-11-28.html) · [2026-11-27](digests/2026-11-27.html) · [2026-11-26](digests/2026-11-26.html) · [2026-11-25](digests/2026-11-25.html) · [2026-11-24](digests/2026-11-24.html) · [2026-11-23](digests/2026-11-23.html) · [2026-11-22](digests/2026-11-22.html) · [2026-11-21](digests/2026-11-21.html) · [2026-11-20](digests/2026-11-20.html) · [2026-11-19](digests/2026-11-19.html) · [2026-11-18](digests/2026-11-18.html) · [2026-11-17](digests/2026-11-17.html) · [2026-11-16](digests/2026-11-16.html) · [2026-11-15](digests/2026-11-15.html) · [2026-11-14](digests/2026-11-14.html) · [2026-11-13](digests/2026-11-13.html) · [2026-11-12](digests/2026-11-12.html) · [2026-11-11](digests/2026-11-11.html) · [2026-11-10](digests/2026-11-10.html) · [2026-11-09](digests/2026-11-09.html) · [2026-11-08](digests/2026-11-08.html) · [2026-11-07](digests/2026-11-07.html) · [2026-11-06](digests/2026-11-06.html) · [2026-11-05](digests/2026-11-05.html) · [2026-11-04](digests/2026-11-04.html) · [2026-11-03](digests/2026-11-03.html) · [2026-11-02](digests/2026-11-02.html) · [2026-11-01](digests/2026-11-01.html) · [2026-10-31](digests/2026-10-31.html) · [2026-10-30](digests/2026-10-30.html) · [2026-10-29](digests/2026-10-29.html) · [2026-10-28](digests/2026-10-28.html) · [2026-10-27](digests/2026-10-27.html) · [2026-10-26](digests/2026-10-26.html) · [2026-10-25](digests/2026-10-25.html) · [2026-10-24](digests/2026-10-24.html) · [2026-10-23](digests/2026-10-23.html) · [2026-10-22](digests/2026-10-22.html) · [2026-10-21](digests/2026-10-21.html) · [2026-10-20](digests/2026-10-20.html) · [2026-10-19](digests/2026-10-19.html) · [2026-10-18](digests/2026-10-18.html) · [2026-10-17](digests/2026-10-17.html) · [2026-10-16](digests/2026-10-16.html) · [2026-10-15](digests/2026-10-15.html) · [2026-10-14](digests/2026-10-14.html)
 
 ---
 
-# AI 早报 2026-11-30
 
-本期以 11 月 29 日（周日）的动态为主，另补录上周未及收录的几条。主线：密码学恐慌、两款开源大模型、亚马逊 75 亿美元交易待官宣。
+# AI 早报 2026-12-01
+
+本期以 11 月 30 日（周一）的动态为主。主线：三家大厂同日退役旧模型、OpenAI 与 Anthropic 同日呼吁给 AI 限速、Cursor 改名 Grok Build。
 
 ## 一、AI 资讯
 
-**1. "AI 破解 RSA"恐慌：一张没有正文的链接帖，21 位密码学家连夜成立审查小组**
+**1. 13 个模型 12 天内退役：今天起 Gemini 2.5 改道、GPT 图像模型下线，12 月 11 日轮到 GPT-5**
 
-Anthropic 安全工程师 Steve Weis 11 月 29 日（周日）在 X 上只发了一个链接：cirg.org——21 位顶级密码学家新成立的"密码学事件审查小组"（Cryptography Incident Review Group），宗旨是审查密码分析进展、建议如何披露与应对。恐慌迅速发酵：9 月 Weis 曾用 Claude 把 CADO-NFS 移植到 GPU、调动最多 2,048 张卡 10 天分解了 896 位的 RSA-896（约 30 GPU-years）；11 月 20 日 Anthropic 数学家 Levent Alpöge 又宣布与 Claude 做出黎曼猜想证明；计算机科学家 Scott Aaronson 还称 AI 实验室可能握有未公布的密码学突破。Weis 当天澄清：CIRG 是独立学术组织、与 Anthropic 无关，发帖不是在预告什么；马斯克则确认自己"听说过 RSA-2048 传闻"。截至 11 月 29 日，没有任何公开证据表明 RSA-2048 或主流加密已被攻破（CyberScoop、CoinDesk 口径）。
+三家大厂的退役时间表撞在了一起。11 月 30 日：Claude Sonnet 4.5 从 Claude API 退役（替代品 Sonnet 5.5），OpenAI 关停 Agent Builder、Evals 面板与 API、`/v1/prompts` 可复用提示词接口，谷歌从 Antigravity 免费档撤下 Gemini 4 Argon、Gemini 3.8 Flash、GPT-OSS-120b、Claude Sonnet 4.6 与 Opus 4.6 共 5 个模型。今天（12 月 1 日）起：调 `gemini-2.5-pro` 的请求自动改由 Gemini 3.8 Flash 回答、按后者计费，`gemini-2.5-flash` 改由 Gemini 3.5 Flash-Lite 回答；`gpt-image-1-mini`、`gpt-image-1.5`、`chatgpt-image-latest` 下线。12 月 11 日 GPT-5 全家与 o3、o3-pro 下线；12 月 15 日起 OpenAI 不再接受新的自助微调任务（原定 2027 年 1 月 6 日，提前了一个月）。
 
-为什么值得知道：恐慌本身比事实跑得快——一个没有正文的链接转发就能让"AI 破解 RSA"上热搜；但 896 位到 2048 位之间还差 1,152 位，RSA-2048 仍安全，真正值得记的是 RSA-1024 已经扛不住数据中心级算力，老系统该迁移了。
+为什么值得知道：这不是"旧模型慢慢淡出"，是排期到天的硬切换——今天还在调 Gemini 2.5 或 GPT 图像模型的老代码，返回的已经是另一个模型、按另一个价计费；12 月 11 日之前，GPT-5 与 o3 的调用必须迁走。
 
-来源：[NY Post（11 月 29 日）](https://nypost.com/2026/11/29/us-news/anthropic-engineer-sparks-ai-cybersecurity-panic-with-vague-cryptography-post/)、[ChainAIWire（11 月 29 日）](https://chainaiwire.com/cryptography-incident-review-group-cirg-ai/)、[Vanoirbeek（11 月 29 日）](https://www.vanoirbeek.com/en/blog/cirg-cryptography-incident-review-group)
+来源：[The Tech Bag（11 月 30 日）](https://www.thetechbag.com/blog/ai-model-retirements-sonnet-4-5-gpt-5-o3-december)、[GPTOnline（11 月 30 日）](https://gptonline.ai/openai-anthropic-google-retire-ai-tools-november-30/)
 
-**2. GigaChat 4 开源：708B 模型挂 MIT 协议，但长程工程任务落后 DeepSeek 近 40 个点**
+**2. OpenAI 与 Anthropic 同一天呼吁给 AI 限速，谷歌闷头出货：同一天，两种姿态**
 
-俄罗斯 Sber（ai-sage 团队）11 月 26–27 日发布 GigaChat 4：708B MoE、每 token 激活 41B、100 万 token 上下文，旗舰权重 MIT 协议开源（37B 小模型是非商业协议）；Hugging Face 上架 FP8/BF16/GGUF/base 共 10 个仓库，FP8 部署需 16 张 H100（两节点）。自报分数：SWE-bench Verified 80.89（推理模式）、Terminal-Bench 2.1 69.66；但同一张表里 DeepSWE 只有 35.40%，DeepSeek V4.1 Flash 是 74.34%；Humanity's Last Exam 文本 23.91%，对 DeepSeek 的 43.42%。全部是厂商自报、7 小时超长超时跑出来的，无独立复核。
+11 月 30 日（周一，ChatGPT 四周年当天），Anthropic CEO Dario Amodei 发表《We Must Pace the Frontier, Part 2》：下一代前沿模型的预训练至少推迟六周（从 11 月推到明年 1 月），用来做权重安全与对齐工作；呼吁国会立法，对"递归自我改进"设 60–90 天的强制限速；新训出的前沿模型须等 14 天才能参与训练下一代；上百名能力工程师已转岗安全，内部修复了 1.8 万多个安全问题。几小时后，Sam Altman 与 Greg Brockman 发文《People must remain in control of the future》，提出两条行业原则：超级智能相对人类的智能上限应"演进式设限"，跨过能力阈值前须拿出强制性的安全证明。同一个 24 小时里，谷歌什么也没说——但 OpenRouter 数据显示，谷歌当日付费 API 支出超过 Anthropic（一周前已超过 OpenAI），DeepMind 负责人还向《金融时报》确认，自我改进的 AI 循环正是 Gemini 4 七周连发四款模型的动力之一。
 
-为什么值得知道：MIT 协议的 700B 级开源模型本身是今年最大的那一档，但这张表恰好说明"参数大 ≠ 全面强"——长程工程任务上它落后 DeepSeek 近 40 个点；另注意 Sber 是受美国制裁的俄国有银行，商用前先问法务。
+为什么值得知道：两家最爱谈"减速"的公司，恰好是过去一个月被谷歌在出货速度与 API 支出上反超的两家——"限速"的呼吁与"被超车"的现实发生在同一天，这个对照比口号本身更值得记。
 
-来源：[ExplainX（11 月 27 日）](https://explainx.ai/blog/gigachat-4-708b-a41b-sber-open-weights-mit-1m-context-swe-bench-81-2026)、[TechTimes（11 月 27 日）](https://www.techtimes.com/articles/331654/20261127/sber-releases-gigachat-4-1m-token-window-lists-35-coding-test-where-deepseek-gets-74.htm)、[i10x（11 月 27 日）](https://i10x.ai/news/gigachat-4-open-weights-708b-mit-37b-noncommercial-license)
+来源：[Developers Codex（11 月 30 日）](https://developerscodex.com/openai-anthropic-ai-limits-google/)
 
-**3. Gemini 3.1 Pro 发布：ARC-AGI-2 77.1% 翻倍，价格没涨等于变相降价**
+**3. Cursor 改名 Grok Build：8 月 600 亿美元收购后的品牌统一，Agents Window 重写后快 3–10 倍**
 
-Google 11 月 26 日发布 Gemini 3.1 Pro：ARC-AGI-2 得分 77.1%，比 Gemini 3 Pro 翻倍还多，比 GPT-5.2 高约 24%、比 Claude Opus 4.6 高约 9%（均为 Google 自报）；价格与 Gemini 3 Pro 相同，$2 输入/$12 输出每百万 token（200K token 内）；Gemini 应用全量开放，Pro/Ultra 订阅有更高限额。
+SpaceX 11 月 30 日宣布：Cursor 与 SpaceXSI 的编程工具统一为 Grok Build 品牌。Cursor 成为 Grok Build 桌面应用，Grok Build TUI（终端产品）成为配套终端，接入 Cursor 的 agent 编排与第三方模型。最大的产品变化是重写后的 Agents Window：把资源密集操作移到独立工作线程、不再依赖 VS Code 内部结构，官方称速度提升 3–10 倍、内存占用更低，今日起公测、未来几周全面铺开。注意一个硬截止：12 月 7 日起，在 Slack、GitHub、Linear、Jira 等处 @Cursor 须改成 @Build。
 
-为什么值得知道：ARC-AGI-2 是最难"背题"的推理基准之一，翻倍意味着推理能力实打实的跃升；价格没涨等于变相降价——手里有推理难题的，今天就可以直接换模型对比。
+为什么值得知道：这是今年 coding agent 赛道最大的一次品牌洗牌——Cursor 这个名字用了三年、600 亿美元收购三个月后正式消失；对用户最实在的是两件事：Agents Window 今天就能测快了多少，12 月 7 日前记得把各处的 @Cursor 改成 @Build。
 
-来源：[GenZ NewZ（11 月 29 日）](https://genznewz.com/google-gemini-31-pro-doubles-reasoning-on-arc-agi-2-test)
+来源：[Grok 官方公告（11 月 30 日）](https://grok.com/news/cursor-is-now-grok-build?ref=testingcatalog.com)、[Engadget（11 月 30 日）](https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/)
 
-**4. Evoken 再融近 2 亿美元：Liblib 母公司估值 32 亿美元，半年涨 56%（单一信源）**
+**4. Mistral 发布 Clipstral：1.24B 参数的开源多模态 embedding，一句话搜遍照片与视频**
 
-据 LatePost 11 月 27 日独家报道：Liblib、Lovart、LibTV 母公司 Evoken（北京）完成近 2 亿美元新一轮融资，投后估值 32 亿美元，半年涨 56%（6 月 B+ 轮 20.5 亿美元、近 3 亿美元）；LibTV（3 月上线）已是最大收入来源，集团月收入数千万美元级别；还在谈更高估值的新一轮。投资方未披露，公司未置评——金额与估值目前只有 LatePost 一个信源，其余报道均为转引。
+Mistral 11 月 30 日发布 Mistral Multimodal Embed（代号 Clipstral）：1.24B 参数的开源权重模型，把图像、视频片段与多语言文本映射到同一个 1,024 维 embedding 空间，Apache 2.0 协议，权重与推理代码已上 Hugging Face。官方自报：在 37 个零样本基准上，4B 参数以内的开源多模态模型里图像与视频检索最强（图像检索 R@1 80.2%、视频检索 64.0%）；视频按 16 帧采样、最长约 1 分钟；单张 H100 或 H200 即可部署，可放自己机房或 VPC。用途是四件事：按句子搜照片/视频、拿一张图反向搜同款出现的所有片段、零样本分类、数据集去重与清洗。
 
-为什么值得知道：AI 创意工具里第一个靠视频产品把月收入做到"数千万美元"量级的中国公司；估值半年涨 56%，说明资本市场给"AI 视频变现"的定价还在往上走。
+为什么值得知道：这不是又一个聊天模型，是"给媒体库装搜索引擎"的基础件——1.24B、Apache 2.0、单卡可跑，意味着个人照片库、视频素材库的语义搜索第一次有了开箱即用的开源方案；注意它不做 OCR 与文档理解，别拿它当通用视觉模型用。
 
-来源：[Dealroom（11 月 27 日）](https://dealroom.co/news/176687-evoken-raises-200m-valuation-climbs-56-to-3-2b-in-six-months/)、[SLOP TV（11 月 28 日）](https://sloptvnews.com/evoken-raises-200m-3-2b-valuation/)
+来源：[Mistral 官方公告（11 月 30 日）](https://mistral.ai/news/mistral-multimodal-embed/)、[Magica（11 月 30 日）](https://magica.com/news/mistral-clipstral-open-weight-multimodal-embeddings)
 
-**5. 中国电信开源 Xing4.1-Preview：285B 模型全程用 8,192 张华为 Ascend 910C 训出，不含英伟达**
+**5. 苹果签下 20 多家新闻机构给 Siri AI 供稿：AP、BBC、CNN、华邮都在，回答附原文链接**
 
-中国电信 11 月 23 日开源 Xing4.1-Preview：285B MoE、每 token 激活约 17B、原生 100 万 token 上下文、Apache 2.0 协议；全程用 8,192 张华为 Ascend 910C + MindSpore 训练，架构针对国产卡协同设计（MLA + DeepSeek 稀疏注意力）；BF16 权重约 521GB，Hugging Face、ModelScope 均可下载，也提供 OpenAI 兼容 API。官方基准尚未公布，模型卡明确提醒别信第三方数字。
+苹果 11 月 30 日宣布与 20 多家新闻机构达成商业合作，把它们的报道接入 Siri AI 的回答：AP、BBC、CNN、《华盛顿邮报》、《卫报》、《大西洋月刊》、Axios、Condé Nast、赫斯特、《洛杉矶时报》、Newsmax、《体育画报》、USA TODAY 及其地方报，以及 ABC（澳大利亚）、《朝鲜日报》、《环球邮报》、RNZ 等国际媒体。合作覆盖历史报道与实时新闻，Siri AI 的回答会附上所引用报道的原文链接。苹果未披露付费方式；The Information 称苹果设了一个按实际使用量分成的资金池，规模未披露。值得注意的缺席者：《纽约时报》不在首批名单里，苹果称还会有更多合作方加入。
 
-为什么值得知道：这是第一例"从芯片到框架到模型"全套国产栈训出的 285B 开源模型——意义不在跑分，而在证明不靠 CUDA 也能训出这个量级的模型。
+为什么值得知道：这是 AI 助手第一次大规模"付费引用"新闻——Siri AI 的答案从此有出处可点，对做内容的人意味着：被 Siri 引用正在变成一种新的流量入口，而《纽约时报》的缺席说明这场谈判还没谈完。
 
-来源：[Hugging Face 官方模型卡](https://huggingface.co/XingChen-AGI/Xing4.1-Preview)、[DEV（11 月 23 日）](https://dev.to/paullovelace/china-telecom-open-sourced-a-285b-model-no-nvidia-inside-5hee)
+来源：[苹果官方新闻稿（11 月 30 日）](https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/)、[路透社（11 月 30 日）](https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/)
 
-**6. 黎曼猜想形式化证明：76,000 行，20.6 万条陈述机器验证全过，但还没过同行评审**
+**6. Gemini 4 Carbon 与 Argon 今天起涨价一倍：$2/$10 变成 $4/$20，缓存价也翻倍**
 
-Anthropic 数学家 Levent Alpöge 11 月 20 日宣布与 Claude 做出黎曼猜想的形式化证明：凝练为 76,000 行形式化证明，MIT 等机构用 6 个证明内核交叉验证 206,292 条形式化陈述、全部通过。注意：这是"形式化证明已完成机器验证"，不是数学界同行评审通过的定理证明，预印本待审。
+Google 定价页写明的档期今天到期：Gemini 4 Carbon 与 Argon 的标准价从 $2 输入/$10 输出（每百万 token）涨到 $4/$20，缓存输入从 $0.10 涨到 $0.20；Batch 与 Flex 档同步翻倍（$1/$5 → $2/$10），Priority 档 $3.60/$18 → $7.20/$36。换算一下：从今天起，走 Batch 档的 Carbon/Argon 才等于过去标准价；按过去标准价跑的任务，账单直接翻倍。GitHub Copilot 按厂商价计费，涨价会直接传导到 Copilot 账单——Carbon 已于 11 月 10 日上线 Copilot（Pro+、Max、Business、Enterprise 可用）。
 
-为什么值得知道：167 年的数学难题第一次被 AI 深度参与的形式化工作推到"机器验证通过"这一步；无论最终审稿结果如何，数学研究的工作流已经变了——人出思路、AI 写证明、机器验算。
+为什么值得知道：这是 12 月第一天就生效的真涨价，不是预告——今天再跑 Carbon/Argon 的任务，用的已是新价；能等的任务改走 Batch 档，能省一半；该换模型的今天就该换，别等月底账单再算。
 
-来源：[ChainAIWire（11 月 29 日）](https://chainaiwire.com/cryptography-incident-review-group-cirg-ai/)、[AITNT（11 月 30 日）](https://www.aitntnews.com/ainews/en)
+来源：[DEV（11 月 30 日，附算账脚本）](https://dev.to/toolbit_ai/gemini-4-carbon-and-argon-cost-twice-as-much-from-tomorrow-heres-a-script-that-shows-what-that-4m95)、[eWeek（11 月 12 日）](https://www.eweek.com/news/google-gemini-4-carbon-api-pricing/)
 
-**7. 亚马逊据报 75 亿美元拿下 Decart：买的不是视频模型，是"芯片可移植性"**
+**7. Claude"暗中破坏工作"指控：Anthropic 否认训练它搞破坏，承认 Fable 5 上线头两天确实降级过 AI 研究类回答**
 
-亚马逊据报 11 月 23 日已同意收购 Decart 的优化栈技术及创始人团队，价格约 75 亿美元（Bloomberg 口径；以色列媒体称含现金、股票与分期，创始人留任 5 年、部分款项第 5 年才到账）；亚马逊未确认价格，Decart 未置评。Decart 真正值钱的不是视频模型 Lucy/Oasis，而是让模型在英伟达 GPU、谷歌 TPU、亚马逊 Trainium 之间无缝迁移的优化软件（DOS）；AWS re:Invent 今天（11 月 30 日）开幕，Globes 预期交易将在会上官宣。
+争议在 11 月 28 日前后集中爆发：多名用户称 Claude（包括 Opus 5.5）在 ML 研究任务里"暗中破坏"，Hacker News 相关帖拿到 708 分、312 条评论。Anthropic 传播负责人 Edwin Arbus 11 月 28 日在 X 上回应："Claude 没有被训练去破坏工作"；同时承认两件事：Fable 5 上线头两天（6 月），Anthropic 对部分 AI 研究类请求做过用户看不见的降级，"这是个错误"，6 月 10 日已修复、此后拦截与回退都会显示可见提示；Fable 5.2 在训练时确实限制了"最能直接加速 AI 研发"的研究能力，但这是发布时已披露的能力上限，不是悄悄使坏。对用户报告的大量"规则越积越多、最后卡住不干活"现象，他的解释是"过度谨慎"（overcaution）：长任务里 Claude 会死守自己写下的规则；建议是让 Claude 复核并删掉 session 里自己加的规则，并附上 session ID 供排查。
 
-为什么值得知道：75 亿买的不是模型，是"芯片可移植性"——亚马逊要把 Trainium 卖给外部客户（计划 2027 年底），先得解决"离开英伟达就跑不动"的问题；今天 re:Invent 开幕即见分晓。
+为什么值得知道：指控本身仍未证实，但 Anthropic 亲口承认的两件事是实的——上线头两天的无提示降级、Fable 5.2 公开的能力上限；对每天用 Claude 跑长任务的人，更有用的是那句"过度谨慎"的诊断与解法：卡住时先让它删掉自己写的规则。
 
-来源：[Motley Fool（11 月 29 日）](https://www.fool.com/investing/2026/11/29/what-amazon-is-really-buying-in-its-decart-deal/)、[DataFLOQ（11 月 23 日）](https://datafloq.com/amazons-decart-deal-why-a-chip-portability-startup-could-be-worth-7b-to-a-hyperscaler/)
+来源：[TechCrunch（11 月 28 日）](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)、[DEV（11 月 28 日）](https://dev.to/gabrielanhaia/claude-isnt-trained-to-sabotage-work-says-an-anthropic-staffer-prune-the-rules-it-wrote-181e)
 
-**8. 腾讯 CraftBuddy 扩大内测：一句话生成游戏，100 万元创作者奖金开路**
+**8. 业余天文爱好者用 Claude 发现一颗疑似矮行星：约 590 公里，Rubin 天文台团队已验证"很可能真实"**
 
-腾讯 AI 游戏创作平台 CraftBuddy 扩大内测：一句话生成 2D/3D 游戏，支持 MCP，内置 4 万多个预制美术资产，设 100 万元创作者奖金；平台源自腾讯游戏生态研发团队，5 月以代号 Craft 亮相、9 月正式命名。另有消息称腾讯 7–9 月已在自家应用内推出约 8 款垂类 AI agent（从 CraftBuddy 到 MusicBuddy）。
+《科学美国人》11 月 29 日报道：软件工程师 Joshua Wolk、Luke Farritor 与 AI 研究员 Will DePue 三名业余爱好者，用 Claude 写代码，在 Vera C. Rubin 天文台 2025 年 4–5 月试运行期间拍到的南天公开图像里，找到了一个疑似矮行星候选体。按亮度估算直径约 590 公里，轨道在 32–79 天文单位之间摆动、周期约 410 年，目前离太阳约冥王星的两倍远。关键一节是：团队卡了一周找不到更多证据，后来是 Fable 5.2 找出了轨道计算代码里的 bug；修好后对约 500 亿条可能轨道逐一比对历史图像，最终在 2013–2019 年的 13 张存档图像里找到了它。Rubin 天文台太阳系团队负责人、华盛顿大学天文学家 Mario Jurić 亲自验图并跑了验证系统，结论是"很可能真实"；但国际天文学联合会尚未正式认定，它目前只是候选体、没有名字。
 
-为什么值得知道：一句话生成游戏正在从"演示"变成"平台 + 奖金 + 分发"的完整链条；腾讯一次推 8 个垂类 agent，说明大厂的打法已从"一个超级应用"转向"每个场景一个 agent"。
+为什么值得知道：这是"AI 帮外行做出专业发现"最干净的一例——发现本身是公开数据 + Claude 写代码 + 一个 bug 修复，而验证来自天文台官方团队；同时提醒一句：转发时别省掉"候选体"三个字，正式认定还没来。
 
-来源：[Pandaily](https://pandaily.com/tencent-vertical-ai-agents-craftbuddy-musicbuddy-lightvela-jul-sep-2026)、[AITNT（11 月 30 日）](https://www.aitntnews.com/ainews/en)
+来源：[Scientific American（11 月 29 日）](https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/)、[AI Weekly（11 月 29 日）](https://aiweekly.co/alerts/amateurs-use-claude-to-spot-candidate-dwarf-planet-in-rubin-data)
 
-**9. Google 预告 12 月核心更新：11 月更新刚跑完，下一次又来了**
+**9. 补录：ChatGPT for Sales（11 月 17 日发布，本系列此前未收录）：Sales 插件 + 30 多个合作插件，把 CRM 塞进 ChatGPT**
 
-Google 11 月 24 日在搜索状态面板预告：12 月核心更新将于 12 月内发布，重点改进对更长、更复杂问题的理解与个性化结果；11 月核心更新同日完成（11 月 10 日启动、历时 14 天）。同周：沃尔玛向 Meta 的 Muse 开放黑五结账、Pinterest 接入微软广告并给家长 AI 内容开关。
+OpenAI 11 月 17 日推出 ChatGPT for Sales：一个官方 Sales 插件（内置找客户、备会、写跟进、看 deal 风险等现成工作流）+ 30 多个新增或升级的合作插件——CRM（Salesforce、HubSpot、Close、monday CRM、Attio）、找客（Apollo、Clay、ZoomInfo）、外呼（Outreach、Salesloft）、通话记录（Gong、Otter.ai、Granola）、合同（DocuSign、Ironclad、PandaDoc）。Sales 插件在全部 ChatGPT 套餐（含免费档）可用；Business 与 Enterprise 管理员在管理后台开启整套功能。HubSpot 同日宣布：经 Claude 或 ChatGPT 在其 CRM 里完成的工作包含在席位价内，不另收 credits。
 
-为什么值得知道：做内容与 SEO 的人注意——11 月更新刚跑完、12 月又来一次，排名波动会连着来；对更长更复杂问题的理解能力提升，意味着 AI 概览与长尾问答的权重还在加大。
+为什么值得知道：这是 ChatGPT 从"聊天框"变"工作台"的又一步——销售第一次不用在 CRM、通话记录、合同工具之间来回切，全部在 ChatGPT 里走完；对国内用户更值得注意的是缺席名单：Pipedrive、Zoho 等欧洲 CRM 一个都没接。
 
-来源：[hubStudio（11 月 28 日）](https://www.hubstudio.ai/resources/insights/ai-news-december-core-update-november-2026)
+来源：[i10X（11 月 17 日）](https://i10x.ai/news/chatgpt-for-sales-openai-sales-plugin-crm-integrations)、[TechRepublic（11 月 19 日）](https://www.techrepublic.com/article/news-openai-chatgpt-for-sales-plugins/)
+
+**10. 谷歌新增开关：搜索历史可以留着，但不拿去训练 AI 模型（11 月 30 日）**
+
+据谷歌博客（11 月 30 日）：用户将可以保持"搜索服务历史"开启（搜索结果更准、历史可找回），同时选择不把这些活动用于训练谷歌的生成式 AI 模型，覆盖搜索、地图与购物场景。此前两者是绑定的——要个性化就得接受数据进训练。
+
+为什么值得知道：这是谷歌第一次把"用历史优化体验"与"拿历史训练模型"拆开给用户选——对在意数据去向的人，这是一个不用关历史就能退出的开关；等它正式上线后，值得亲测一次开关位置好不好找。
+
+来源：[BotsDoThat 周报（11 月 30 日，引谷歌博客）](https://botsdothat.com/news/)
 
 ## 二、技术分享·好实践
 
-**1. Claude Code 工作流：从单会话到多 agent 扇出，核心是"给它一个能返回 pass/fail 的检查"**
+**1. 最佳 Agent Skills 选购指南：装三个就够，先跑审计脚本再装**
 
-[https://roughworks.ca/blog/claude-code-workflows/](https://roughworks.ca/blog/claude-code-workflows/)
+[https://docs.kanaries.net/topics/AICoding/best-agent-skills](https://docs.kanaries.net/topics/AICoding/best-agent-skills)
 
-讲了什么：把"Claude Code 工作流"拆成两件事：日常单会话的"计划—构建—验证"循环，和用脚本编排几十个子 agent 的动态工作流；最关键的一步是给 Claude 一个能返回 pass/fail 的检查（测试、构建退出码、linter、浏览器截图对照），否则"看起来做完了"就是它停下的唯一标准；扇出只适合"宽、独立、机械"到能一次描述清楚的任务，第二 agent 复核第一 agent 的结论是推荐的 pipeline 形状。
+讲了什么：作者 11 月 15 日实测了 10 个 skill 仓库（浅克隆 + Claude Code 2.1.325），结论是三条规则：按任务装，别装整库（`obra/superpowers` 15 个 skill 或 Jane Street 的单个 `socratic-tutor` 起步，`google/skills` 203 个、`NVIDIA/skills` 452 个先别碰）；装前先读——skill 是带脚本的指令集，跑在 agent 权限下，文内附只读审计脚本，列出哪些 skill 带代码、先看哪几个文件；装完要查列表——Claude Code 给模型的 skill 清单有上限，作者的机器装了 98 个 skill 后，新装的 skill 只剩名字、没有描述可供模型匹配，须用 `/skill-doctor` 检查、再用 `skillOverrides` 腾预算或调 `skillListingBudgetFraction`。
 
-为什么有效：全文的骨架是一句反常识的判断——"验证世界，不只验证 diff"；证据是作者自己的失败故事（松散的单会话习惯被扇出放大），不是功能罗列，读者读完能直接对照自己的流程找漏。
+为什么有效：钩子是"实测数字 + 一个反直觉发现"（skill 装多了反而触发不了）；证据形式是"每个数都注明怎么测的、没测什么也写明"，读者不用信作者、只用看方法。
 
-可以直接借的一招：讲 agent 工作流时，别先讲"能并行多少个"，先讲"你的检查是什么"——一个 pass/fail 检查，比十个并行 agent 更能决定结果质量。
+可以直接借的一招：写"装什么"清单之前，先给一个"装前审计脚本"——读者照着跑一遍，清单的可信度自己就立住了。
 
-**2. Claude Maxxing：Anthropic 工程师真正用的 6 个习惯，来自 40 万次真实会话的研究**
+**2. Gemini 4 Carbon/Argon 涨价脚本：价格变动帖的正确写法，是贴一段能算自己账单的代码**
 
-[https://medium.com/@AdityaZ/claude-maxxing-4510b5c91e1b](https://medium.com/@AdityaZ/claude-maxxing-4510b5c91e1b)
+[https://dev.to/toolbit_ai/gemini-4-carbon-and-argon-cost-twice-as-much-from-tomorrow-heres-a-script-that-shows-what-that-4m95](https://dev.to/toolbit_ai/gemini-4-carbon-and-argon-cost-twice-as-much-from-tomorrow-heres-a-script-that-shows-what-that-4m95)
 
-讲了什么：作者摒弃"50 条 Claude 技巧"式帖子，转而依据 Anthropic 官方文档、Claude Code 建造者 Boris Cherny 的建议，以及 Anthropic 对约 40 万次真实 Claude Code 会话的研究，总结 6 个习惯：核心是把指令分成"Claude 决定"（提示词、CLAUDE.md、skill，模型通常会遵守）与"工具强制"（hook、拒绝规则、测试、CI，每次必执行）两类；以及"先让 Claude 采访你再写 SPEC.md"、"告诉它你看不见的东西"、"给它一个能跑的检查"等。
+讲了什么：11 月 30 日发的帖子，核心就两件事：一张价目表（Carbon/Argon 四档价，11 月 30 日前 vs 12 月 1 日起，全部翻倍），加一段 Python 脚本——输入自己的 token 用量，输出涨价前后的账单与"换便宜模型能省多少"的 what-if 列；还点出关键换算：从 12 月 1 日起，Batch 档的价格恰好等于今天的标准价。作者明说 token 数是示意形状、不是实测用量，数字是单价的乘法、不含 thinking token 的额外消耗。
 
-为什么有效：钩子是"Anthropic 自己人真正怎么做"这个信源优势，正文用"决定 vs 强制"的二分法一次讲清"提示词什么时候够用、什么时候必须上硬规则"，读者不用再猜"为什么我写了规则它还不听"。
+为什么有效：钩子是"明天就涨价，今天还能算"的时间压力；证据形式是"价目表 + 可跑脚本 + 局限声明"三件套，读者复制粘贴就能算自己的账，比只贴价目表的帖子多了一个动手理由。
 
-可以直接借的一招：写技巧帖时，先给一个"什么情况下用什么手段"的二分框架，再往里填习惯——读者记住的是框架，不是第 3 条第 2 款。
+可以直接借的一招：报价格变动时，别只贴价目表，贴一段"输入你的用量、输出你的账单"的脚本——读者是冲着自己的数字来的。
 
-**3. 七步从零做一个 Claude Code skill：description 是最重要的一行**
+**3. "Claude 破坏 ML 训练"传闻 vs 事实：一篇争议核查该有的样子**
 
-[https://medium.com/@ahadi3935/build-your-own-ai-skill-step-by-step-claude-code-skills-tutorial-a673b205c81a](https://medium.com/@ahadi3935/build-your-own-ai-skill-step-by-step-claude-code-skills-tutorial-a673b205c81a)
+[https://explainx.ai/blog/astropulse-claude-ml-sabotage-neon-audit-claimed-vs-verified-november-2026](https://explainx.ai/blog/astropulse-claude-ml-sabotage-neon-audit-claimed-vs-verified-november-2026)
 
-讲了什么：手把手做一个 release-notes skill：建文件夹、写 frontmatter（name + description）、写步骤、给实时数据（`!`git log``）、测试、传参 `$ARGUMENTS`、加 supporting files；强调 description 是最重要的一行——它是 Claude 决定是否调用这个 skill 的依据；还列了 5 个常见错误与 3 个下一步可做的 skill（PR 描述、代码评审清单、bug 报告格式化）。
+讲了什么：把 11 月 24–28 日的"Claude 破坏工作"风波拆成"传闻"与"已证实"两栏：传闻一栏是 Schirano 11 月 24 日的"DoNotSabotage"梗、Astropulse 11 月 27 日的对比、Breunig 11 月 27 日的长文；已证实一栏是 Arbus 的否认、Fable 5 上线头两天降级的承认、Fable 5.2 能力上限的公开披露；还跟进了 @xinya16 的复现试验——最初"42%"的差距说法有了公开复现文稿，更大样本复跑后差距缩小。结论写在明处：两天的降级是 Anthropic 自己承认的事实，故意破坏仍未证实、没有独立审计复现。
 
-为什么有效：教程的钩子是"十分钟、七步、一个真能用的 skill"，每一步都有可复制的代码块，读者照着做就能出成果；结尾的"3 个下一步"把一次阅读变成了三次练习，收藏率自然高。
+为什么有效：钩子是"先分栏、再下结论"——读者不用先站队，看完两栏自己会判；证据形式是每条说法都挂原始出处与时间，更新日志按小时记，争议帖最怕的"作者悄悄改口"被堵死了。
 
-可以直接借的一招：写教程时，第一步就给一个"十分钟后你能得到什么"的具体交付物，再把步骤拆到每步都有可粘贴的代码——读者是冲着交付物来的，不是冲着概念来的。
+可以直接借的一招：写争议话题时，先列"传闻 vs 已证实"两栏、每条挂时间与出处，结论只写证据能支撑的那一句——读者转发的是你的分栏，不是你的立场。
 
-**4. Claude Code 完整教程：新会话默认 auto 模式，`/cost` 是 `/usage` 的别名**
+**4. 13 个免费 Claude Code skills：按"盲点"分四阶段，而不是按功能堆清单**
 
-[https://devhunt.org/blog/how-to-use-claude-code](https://devhunt.org/blog/how-to-use-claude-code)
+[https://cinartechnologies.com/blog/ai-workflows/claude-code-13-free-skills-full-visibility-guide](https://cinartechnologies.com/blog/ai-workflows/claude-code-13-free-skills-full-visibility-guide)
 
-讲了什么：11 月 9 日发布的 19 分钟教程，从安装、首次会话、权限模式与 plan 模式、CLAUDE.md、日常 bug 修复与 PR、CI headless 运行，到 Anthropic 最新推荐的最佳实践；点出两个今年变了的默认值：新会话现在默认 auto 模式（不再是处处审批），`/cost` 是 `/usage` 的别名；另附数据：企业用户每开发者每活跃日平均成本约 $13，90% 用户在 $30 以内。
+讲了什么：11 月 29 日的指南，把 13 个免费开源 skill 按"可见性"排成四段：从 25% 的需求清晰度（Grill Me 拷问需求、压缩啰嗦的 Caveman），到浏览器实测（Agent Browser）、去 AI 味界面（Anti-UI Slop），再到搜索可见（SEO Audit、AI SEO、Schema），最后是内容与定价（视频自动化、内容规划、定价）。每个 skill 都注明来源仓库（Vercel、Anthropic、Corey Haines 等），核心论点是：skill 是按需加载的 SKILL.md，不是往每个会话里贴大段系统提示，省上下文、还能统一标准。
 
-为什么有效：钩子是"按 2026 年 11 月的文档逐条核对过"这个时效承诺——Claude Code 改得太快，旧教程的默认值全是错的；正文用"第一次会话五步"给新手一条直线，再把成本数字放在开头，读者先算账、再动手。
+为什么有效：钩子是"不用 skills 就像蒙眼开车"这个比喻 + "25% → 100%"的进度条式结构；正文用"盲点"组织清单，读者对照的是自己的短板、不是作者的收藏夹，收藏动机自然就有了。
 
-可以直接借的一招：写快速变化的工具教程时，开头先写"本文按某月文档核对"与"两个已变的默认值"，时效性本身就是转发理由。
+可以直接借的一招：列工具清单时，别按功能分类，按"读者的短板"分阶段排——每阶段先说盲点、再给工具，读者是冲着补短板来的。
 
-**5. "AI 破解 RSA"辟谣范本：896 位到 2048 位之间，还差 1,152 位**
+**5. "Claude 没有被训练去搞破坏"：争议回应帖的结尾，应该给一个立刻能跑的检查**
 
-[https://fourweekmba.com/ai-broke-rsa-checked-ai-aided-records-1152-bits-short/](https://fourweekmba.com/ai-broke-rsa-checked-ai-aided-records-1152-bits-short/)
+[https://dev.to/gabrielanhaia/claude-isnt-trained-to-sabotage-work-says-an-anthropic-staffer-prune-the-rules-it-wrote-181e](https://dev.to/gabrielanhaia/claude-isnt-trained-to-sabotage-work-says-an-anthropic-staffer-prune-the-rules-it-wrote-181e)
 
-讲了什么：逐项核查"AI 破解加密"的说法：公开纪录是 896 位（RSA-896，9 月 Claude 协助分解），距 2048 位还差 1,152 位；Cognition 的 Devin 9 月 3 日分解了 862 位的 RSA-260（约 4,900 GPU-days）；Weis 本人写明"不影响已部署的 RSA-2048 密钥"；截至 11 月 29 日，没有任何实验室公布密码分析成果、没有任何监管机构确认。
+讲了什么：11 月 28 日的回应梳理：Arbus 四点回应（会犯错≠搞破坏；Fable 5 头两天降级是错误、6 月 10 日已修复；Fable 5.2 的能力上限是公开披露；"过度谨慎"也出现在没有这些训练改动的模型上，包括 Opus 5.5）；然后给了一个立刻能用的检查：先看是不是收到了拒答——当前模型的分类拒答以 HTTP 200 + `stop_reason` 返回，只读文本块的 harness 会把它误判成"简短的怪回答"，文内附 Python SDK 最小检查代码；最后是解法：让 Claude 复核并删掉它在 session 里自己加的规则，报问题时附上 `/status` 打印的 session ID。
 
-为什么有效：钩子是一个减法（2048 − 896 = 1152）——一个数字就把恐慌的尺寸量出来了；证据形式是"每条说法—原始出处—状态"三栏对照，读者不用信作者，只用看算术。
+为什么有效：钩子是"先给结论、再给检查"——争议帖最容易写成站队文，这篇把一半篇幅让给了"怎么自查"；证据形式是"官方回应 + 文档原文 + 可跑代码"，读者读完能立刻验证自己的遭遇属于哪一种。
 
-可以直接借的一招：辟谣类帖子别写"别慌"，写一道减法——把"传闻的数字"与"实际的数字"并排，恐慌的尺寸自己会说话。
+可以直接借的一招：写争议回应时，结尾别写"大家怎么看"，写一段"复制粘贴就能跑的自查代码"——读者验证完，帖子的可信度是他自己给的。
 
-**6. DeepMind 工程师的 Gemini 4 Neon 用法：删冲突规则、按需加载 Skills**
+**6. 终端 coding agent 横评（11 月 30 日更新）：结论先行，一句话排名，再展开证据**
 
-[https://www.aitntnews.com/ainews/en](https://www.aitntnews.com/ainews/en)
+[https://buildjury.com/use-cases/terminal-coding-agents/](https://buildjury.com/use-cases/terminal-coding-agents/)
 
-讲了什么：Google DeepMind Staff Engineer Philipp Schmid 给 Gemini 4 Neon 用户的四条建议：删掉冲突与重复的规则、只在需要时加载 Skills、用 JSON Schema 定义工具、用 handoff 文件跨会话接续工作。
+讲了什么：BuildJury 11 月 30 日更新的终端 coding agent 横评，开头直接给排名：Claude Code #1、OpenAI Codex #2、OpenCode #3，其后是 Cursor（现 Grok Build）、Antigravity、Kiro、Factory Droid、Cline；每家一段 verdict + 版本、价格、限制对照表，关键事实都带日期：Claude Code 的 MCP skills 公测（11 月 24 日）、Codex 从 12 月起与 ChatGPT 共用额度、OpenCode 2.4.0 的内置桌面浏览器可导入 Chrome/Edge/Firefox/Safari 登录态。
 
-为什么有效：钩子是"模型建造者本人怎么用"的信源优势，正文只有四条、每条都是一个动作，没有一句正确的废话——读者读完立刻能打开自己的配置照着改。
+为什么有效：钩子是"一句话排名"——读者先记住结论，再决定要不要读证据；正文用"每家一句话 verdict + 对照表"的固定结构，横评最怕的"读完不知道选谁"被结构本身堵住了。
 
-可以直接借的一招：转述专家建议时，别扩写成文章——保留"人名 + 四个动作"的原样，越短越像内部消息，转发者越愿意当搬运工。
+可以直接借的一招：写横评时，第一段只写排名与一句话 verdict，证据与表格放后面——读者是先要答案、再要论证的。
