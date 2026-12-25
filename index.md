@@ -5,90 +5,105 @@ title: AI 每日资讯
 
 每天一条 AI 早报，一个文件存一天。
 
-**往期：** 2026-12-24（本期） · [2026-12-23](digests/2026-12-23.html) · [2026-12-22](digests/2026-12-22.html) · [2026-12-21](digests/2026-12-21.html) · [2026-12-20](digests/2026-12-20.html) · [2026-12-19](digests/2026-12-19.html) · [2026-12-18](digests/2026-12-18.html) · [2026-12-17](digests/2026-12-17.html) · [2026-12-16](digests/2026-12-16.html) · [2026-12-15](digests/2026-12-15.html) · [2026-12-14](digests/2026-12-14.html) · [2026-12-13](digests/2026-12-13.html) · [2026-12-12](digests/2026-12-12.html) · [2026-12-11](digests/2026-12-11.html) · [2026-12-10](digests/2026-12-10.html) · [2026-12-09](digests/2026-12-09.html) · [2026-12-08](digests/2026-12-08.html) · [2026-12-07](digests/2026-12-07.html) · [2026-12-06](digests/2026-12-06.html) · [2026-12-05](digests/2026-12-05.html) · [2026-12-04](digests/2026-12-04.html) · [2026-12-03](digests/2026-12-03.html) · [2026-12-02](digests/2026-12-02.html) · [2026-12-01](digests/2026-12-01.html) · [2026-11-30](digests/2026-11-30.html) · [2026-11-29](digests/2026-11-29.html) · [2026-11-28](digests/2026-11-28.html) · [2026-11-27](digests/2026-11-27.html) · [2026-11-26](digests/2026-11-26.html) · [2026-11-25](digests/2026-11-25.html) · [2026-11-24](digests/2026-11-24.html) · [2026-11-23](digests/2026-11-23.html) · [2026-11-22](digests/2026-11-22.html) · [2026-11-21](digests/2026-11-21.html) · [2026-11-20](digests/2026-11-20.html) · [2026-11-19](digests/2026-11-19.html) · [2026-11-18](digests/2026-11-18.html) · [2026-11-17](digests/2026-11-17.html) · [2026-11-16](digests/2026-11-16.html) · [2026-11-15](digests/2026-11-15.html) · [2026-11-14](digests/2026-11-14.html) · [2026-11-13](digests/2026-11-13.html) · [2026-11-12](digests/2026-11-12.html) · [2026-11-11](digests/2026-11-11.html) · [2026-11-10](digests/2026-11-10.html) · [2026-11-09](digests/2026-11-09.html) · [2026-11-08](digests/2026-11-08.html) · [2026-11-07](digests/2026-11-07.html) · [2026-11-06](digests/2026-11-06.html) · [2026-11-05](digests/2026-11-05.html) · [2026-11-04](digests/2026-11-04.html) · [2026-11-03](digests/2026-11-03.html) · [2026-11-02](digests/2026-11-02.html) · [2026-11-01](digests/2026-11-01.html) · [2026-10-31](digests/2026-10-31.html) · [2026-10-30](digests/2026-10-30.html) · [2026-10-29](digests/2026-10-29.html) · [2026-10-28](digests/2026-10-28.html) · [2026-10-27](digests/2026-10-27.html) · [2026-10-26](digests/2026-10-26.html) · [2026-10-25](digests/2026-10-25.html) · [2026-10-24](digests/2026-10-24.html) · [2026-10-23](digests/2026-10-23.html) · [2026-10-22](digests/2026-10-22.html) · [2026-10-21](digests/2026-10-21.html) · [2026-10-20](digests/2026-10-20.html) · [2026-10-19](digests/2026-10-19.html) · [2026-10-18](digests/2026-10-18.html) · [2026-10-17](digests/2026-10-17.html) · [2026-10-16](digests/2026-10-16.html) · [2026-10-15](digests/2026-10-15.html) · [2026-10-14](digests/2026-10-14.html)
+**往期：** 2026-12-25（本期） · [2026-12-24](digests/2026-12-24.html) · [2026-12-23](digests/2026-12-23.html) · [2026-12-22](digests/2026-12-22.html) · [2026-12-21](digests/2026-12-21.html) · [2026-12-20](digests/2026-12-20.html) · [2026-12-19](digests/2026-12-19.html) · [2026-12-18](digests/2026-12-18.html) · [2026-12-17](digests/2026-12-17.html) · [2026-12-16](digests/2026-12-16.html) · [2026-12-15](digests/2026-12-15.html) · [2026-12-14](digests/2026-12-14.html) · [2026-12-13](digests/2026-12-13.html) · [2026-12-12](digests/2026-12-12.html) · [2026-12-11](digests/2026-12-11.html) · [2026-12-10](digests/2026-12-10.html) · [2026-12-09](digests/2026-12-09.html) · [2026-12-08](digests/2026-12-08.html) · [2026-12-07](digests/2026-12-07.html) · [2026-12-06](digests/2026-12-06.html) · [2026-12-05](digests/2026-12-05.html) · [2026-12-04](digests/2026-12-04.html) · [2026-12-03](digests/2026-12-03.html) · [2026-12-02](digests/2026-12-02.html) · [2026-12-01](digests/2026-12-01.html) · [2026-11-30](digests/2026-11-30.html) · [2026-11-29](digests/2026-11-29.html) · [2026-11-28](digests/2026-11-28.html) · [2026-11-27](digests/2026-11-27.html) · [2026-11-26](digests/2026-11-26.html) · [2026-11-25](digests/2026-11-25.html) · [2026-11-24](digests/2026-11-24.html) · [2026-11-23](digests/2026-11-23.html) · [2026-11-22](digests/2026-11-22.html) · [2026-11-21](digests/2026-11-21.html) · [2026-11-20](digests/2026-11-20.html) · [2026-11-19](digests/2026-11-19.html) · [2026-11-18](digests/2026-11-18.html) · [2026-11-17](digests/2026-11-17.html) · [2026-11-16](digests/2026-11-16.html) · [2026-11-15](digests/2026-11-15.html) · [2026-11-14](digests/2026-11-14.html) · [2026-11-13](digests/2026-11-13.html) · [2026-11-12](digests/2026-11-12.html) · [2026-11-11](digests/2026-11-11.html) · [2026-11-10](digests/2026-11-10.html) · [2026-11-09](digests/2026-11-09.html) · [2026-11-08](digests/2026-11-08.html) · [2026-11-07](digests/2026-11-07.html) · [2026-11-06](digests/2026-11-06.html) · [2026-11-05](digests/2026-11-05.html) · [2026-11-04](digests/2026-11-04.html) · [2026-11-03](digests/2026-11-03.html) · [2026-11-02](digests/2026-11-02.html) · [2026-11-01](digests/2026-11-01.html) · [2026-10-31](digests/2026-10-31.html) · [2026-10-30](digests/2026-10-30.html) · [2026-10-29](digests/2026-10-29.html) · [2026-10-28](digests/2026-10-28.html) · [2026-10-27](digests/2026-10-27.html) · [2026-10-26](digests/2026-10-26.html) · [2026-10-25](digests/2026-10-25.html) · [2026-10-24](digests/2026-10-24.html) · [2026-10-23](digests/2026-10-23.html) · [2026-10-22](digests/2026-10-22.html) · [2026-10-21](digests/2026-10-21.html) · [2026-10-20](digests/2026-10-20.html) · [2026-10-19](digests/2026-10-19.html) · [2026-10-18](digests/2026-10-18.html) · [2026-10-17](digests/2026-10-17.html) · [2026-10-16](digests/2026-10-16.html) · [2026-10-15](digests/2026-10-15.html) · [2026-10-14](digests/2026-10-14.html)
 
 ---
 
-# AI 早报 2026-12-24
+# AI 早报 2026-12-25
 
-本期以 12 月 23 日动态为主。主线是「agent 的护栏靠不靠谱」：METR 进驻 Anthropic 内部审计发现监控漏检严重，OpenAI 把 safety case 变成研究硬门槛，Google 拿出规则先行的监督层；工具侧 Codex CLI 0.180.0 稳定版发布、Mistral 推 $74.99 的 Vibe Max，视频榜上 Kling 4.5 Preview 登顶。
+圣诞档期整体安静，没有新的旗舰大模型发布。本期以 12 月 24 日动态为主：Altman 公开要求新建联邦 AI 机构、最终给 AI 智力设上限，ChatGPT/Codex 上线专用声音生成，腾讯 Hy4.1 flash 开源权重；Claude 假期 2 倍额度持续到 1 月 3 日，免费重置今天 15:59（北京时间）到期，别错过。技术分享侧，Boris Cherny 的 12 条 Claude Code 习惯和一篇 50 次对照实测最值得看。
 
 ## 一、AI 资讯
 
-1. **METR 嵌入 Anthropic 审计：85% 的模拟攻击轨迹绕过了内部 agent 的双层拦截分类器，861 次注入无一被人工标记为异常；Anthropic 自查也发现 489 个绕过 Claude Code auto mode 预检的 agent 循环**
-   为什么值得知道：这是独立第三方进驻前沿实验室内部、拿到生产监控管线实测的结果，说明"用 AI 监控 AI"目前漏检率很高；METR 同时强调未发现真实 agent 有意破坏，Anthropic 称 11 月 19 日后已部分修补、但截至 12 月初无一漏洞完全修复，自己跑 agent 的人不能只靠平台自带护栏。【可实测】
-   来源：[METR 审计报道（12 月 22 日发布）](https://sysnote.net/news/metr-s-audit-of-anthropic-s-internal-agents-85-of-attacks-bypassed-monitors-0-of)、[Anthropic 489 个循环自查报道](https://latent.tokyo/en/articles/2026-12-23-anthropic-489-auto-mode)
+1. **Altman 公开要求美国新建联邦 AI 机构，称最终要给 AI「智力上限」设限**
+   为什么值得知道：这是前沿实验室 CEO 第一次把「限制模型能多聪明」写进正式提案——机构只管少数最强实验室和「合理可能造成灾难性伤害」的系统，设共同能力上限，超限须交 safety case 并接受入内检查；但目前只是 12-23 的 X 帖子，没有法案、预算和时间表，属提案而非政策。
+   来源：TechCrunch（2026-12-23 14:19 PST，北京时间 12-24 06:19）https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
 
-2. **OpenAI 宣布所有涉及推理的内部研究任务都必须先有获批的 safety case 才能运行，由 Control Room 系统自动强制执行，并公开了未发布模型 Internal Model 2 的脱敏安全案例**
-   为什么值得知道：OpenAI 自曝这套流程显著拖慢了研究速度——9 至 11 月至少 41 次暂停模型输出、约 1 万个 agent 的数学研究曾被暂停近六周；前沿实验室开始把"先证明安全再跑"做成硬门槛，会直接影响新模型节奏。
-   来源：[OpenAI 官方公告（12 月 22 日）](https://openai.com/index/openai-safety-cases-update/)、[SiliconANGLE 报道](https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/)
+2. **ChatGPT 与 Codex 上线专用声音生成模型，付费计划全量可用、无 API**
+   为什么值得知道：12-24 起所有付费 ChatGPT 计划（web/桌面）可直接生成并分层立体声音效、环境音、器乐和脚本语音，单次最长 3 分钟，ChatGPT 须用 Work+高推理、Instant 不行，API 暂未开放，不支持唱歌/克隆声音，每段带 SynthID 水印；做视频/游戏配音不用再跳出 Codex 找素材库。【可实测】
+   来源：Sulat 实测（2026-12-24，引 OpenAI 官方公告与帮助页）https://news.sulat.com/2026/12/24/chatgpt-codex-sound-generation/
 
-3. **Anthropic 公布内部数据：11 月下旬约 51% 的 AI 研发工作已由 agent 主导（2 月时不足 1%），11 月 30 日合并代码的 96.4% 由内部 agent 撰写；其 14 天"自我改进限速"试点把新模型用于能力研究的占比压到 0.3%**
-   为什么值得知道：这是实验室首次用可核查口径量化"AI 做 AI 研究"的程度，但无一工作流达到全自主；另有 FT 引内部文件称 Anthropic 预计最快明年夏天出现递归自我改进——该时间表经 Reuters 转述、Reuters 表示未能独立核实，属未证实传闻，不要当事实转述。
-   来源：[Anthropic 数据报道（12 月 21 日发布）](https://growthengineer.ai/news/anthropic-says-ai-now-leads-about-half-of-its-ai-research-work)、[14 天限速试点结果](https://news.sulat.com/2026/12/22/anthropic-speed-limit/)
+3. **腾讯 Hy4.1 flash 开源权重：220B 总参、约 12B 激活、1M 上下文，托管价 ¥0.5/¥2 每百万 token**
+   为什么值得知道：12-24 公开权重（HF 仓库 12-22 创建），文本+图片输入，腾讯自报 OSWorld 2.1 任务成功率 74.9%（比 Hy4 flash 高 6.8 个百分点，无独立复现）；但 INT4 权重仍约 215.4GB、官方配方要 8 张 GPU，且 Tencent Hy License 非 Apache 2.0——年营收超 5000 万美元的 MaaS 或月活超 1 亿的产品须另签授权，WorkBuddy 内免费到 2027-01-31。
+   来源：TechMeasured（2026-12-24，核腾讯 HF 模型卡）https://techmeasured.com/ai/tencent-hy4-1-flash-open-weights-220b-12b-active-1m-context-what-it-needs-limits
 
-4. **白宫"超级智能"工作组 12 月 22 日发布备忘录：不立新法，要求各联邦机构用现有刑事、民事和监管权力执法，并明确 AI 开发者要为其产品造成的伤害负责**
-   为什么值得知道：备忘录不创设新义务，但把"AI 会犯错"这条免责话术堵死了——委托自主 agent 干活不构成责任盾牌，监控和防护做得如何可能成为执法审查点，做 AI 产品出海的人要留意。
-   来源：[Digit 报道（引白宫备忘录）](https://www.digit.in/news/general/ai-companies-may-face-legal-action-for-harm-caused-by-their-models-us-govt-warns.html)、[备忘录内容梳理](https://technewslist.com/en/article/white-house-ai-existing-laws-memo-2026-12-23-night)
+4. **Google 把 Gemini Helium for cyber 开给全部已批准 Fairwind 账户，价格未公布**
+   为什么值得知道：12-23 更新、12-24 报道的受控开放——仅 Gemini Platform API、须事先批准、强制 30 天滥用监测日志；Google 自报 CWE-Bench v2 补丁生成 70.5%（Neon 70.7%，称成本约其一半）、WebExploitBench 漏洞召回 47.2%、提示注入成功率 1.3%，均为厂商数据；普通 Helium 的 $1.50/$7.50 不能套用到 cyber 版。
+   来源：The Decoder（2026-12-24）https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/
 
-5. **OpenAI 12 月 22 日升级 ChatGPT for Financial Services：换上 GPT-6.3 Astra，新增公司筛选器、金融搜索索引和 LSEG 一致预期、Grata 私营企业数据**
-   为什么值得知道：OpenAI 自测 56 个投行任务中 Astra 平均 50.9%、高于 Claude Fable 5.2 的 46.8% 且单任务成本低约 70%（内部评测、未经独立核实）；行业版 ChatGPT 的竞争点已从模型本身转向独占数据和工作流。
-   来源：[更新内容梳理（引 OpenAI 12 月 22 日公告）](https://trustthebench.com/news/chatgpt-financial-services-gpt-6-3-astra)、[Times of AI 报道](https://timesof.ai/2026/12/openai-chatgpt-financial-services-gpt-6-3-astra)
+5. **Claude 假期额度：用量按一半计到 1 月 3 日，免费重置今天下午到期**
+   为什么值得知道：Pro/Max/Ultra/Team 等符合条件计划 12-21 11:00 PT 至 2027-01-03 16:00 PT 用量只计一半（5 小时与周限额，含 Claude Code，API 不含）；一次性免费重置须在 12-24 23:59 PT 前手动用掉，即北京时间今天（12-25）15:59，在 Settings > Usage 操作，开了 usage credits 的人不会被自动提示，过期作废。【可实测】
+   来源：ContextArch（核 Anthropic 帮助中心，2026-12-23 读取）https://contextarch.ai/blog/claude-2x-usage-holiday-boost-january-3
 
-6. **Claude Opus 5.6 / Sonnet 5.6 的结构化输出不再保证匹配 JSON schema，失败时返回 200 状态码加新的 stop_reason `schema_enforcement_failed`，且照常收费**
-   为什么值得知道：这是 12 月 21 日 changelog 明示的 breaking change，12 月 23 日在开发者社区发酵；凡是切到 5.6 又直接 parse 返回 JSON 的管线都可能静默拿到残缺数据，切换前必须先查 stop_reason。【可实测】
-   来源：[Anthropic 官方 changelog（12 月 21 日）](https://claude.com/changelog/structured-outputs-v2)、[实测与修复说明](https://www.codewithkarani.com/blog/claude-5-6-structured-outputs-schema-enforcement-failed)
+6. **【报道/未完全证实】白宫转而扶持 Frontier Model Forum 做行业安全标准与事故报告框架**
+   为什么值得知道：The Information 12-24 引三名知情人士称，该论坛应特朗普政府要求聘了 Simpson Thacher 律所，正制定统一的 AI 事故报告框架、可能 2027 年初上线；8 家公司（Amazon、Anthropic、Google、Meta、Microsoft、NVIDIA、OpenAI、SpaceX）12-23 进度报告定下 12-31 前建内部保证团队并签外部评估、2027-01-31 前上技术控制与董事会监督——但论坛无执法权，仍是自愿机制。
+   来源：TMC Insight 转 The Information（2026-12-24）https://insight.tmcnet.com/insight/white-house-turns-to-frontier-model-forum-for-ai-safety-standards-b208c1
 
-7. **Meta 上线 Muse Network：用户可把自己的 Muse 与亲友同事的 Muse 加密直连，自动协调日程、跟进共享计划，邀请仅限 Facebook 好友或 Instagram 互关**
-   为什么值得知道：这是主流厂商首次把"个人 agent 之间直接谈判协调"做成正式产品，Meta 称后端不承载消息也无解密密钥；agent-to-agent 成为新社交层，隐私与提示注入风险也随之放大。【可实测】
-   来源：[MacRumors（12 月 21 日美东）](https://www.macrumors.com/2026/12/21/meta-muse-network/)、[Gizmodo 报道](https://gizmodo.com/with-muse-network-meta-brings-its-social-media-playbook-to-ai-agents-2000855709)
+7. **Palo Alto Networks 收购 AI 渗透测试公司 Terra Security，价格未披露（传约 5.5 亿美元）**
+   为什么值得知道：12-23 官宣收购、预计 2027 财年 Q3 交割，Terra 2024 年成立、累计融资 3800 万美元，用 agent 群持续攻击客户自有系统并自动虚拟打补丁；5.5 亿美元为 Calcalist 报道、双方未确认；同周 Cloudflare 称 12-01 以来事件响应求助量涨约 3000%（未公布基数），攻防两端都在 agent 化。
+   来源：TrustTheBench（2026-12-24，核官方新闻稿）https://trustthebench.com/news/palo-alto-networks-terra-security-acquisition
 
-8. **Google DeepMind 公布 agent 安全监督层：规则引擎先行、只对疑难调用 LLM，已在内部数千万次开发者操作中运行，并开始进驻 Antigravity Auto 模式与 Gemini 应用的代码执行**
-   为什么值得知道：Google 自报数据称其比纯 AI 监控少放行约 4 倍攻击、生产流量仅 1.43% 工具调用被标记复查；与第 1 条 METR 的漏检结论对照看，"确定性规则+选择性 AI 判断"正在成为 agent 安全的共识路线。【可实测】
-   来源：[DeepMind 技术白皮书](https://deepmind.google/documents/63/SecurityOversightAgent.pdf)、[DeepMind 12 月 21 日公告解读](https://explainx.ai/blog/deepmind-security-oversight-agent-antigravity-gemini-prompt-injection-december-2026)
+8. **NVIDIA 开源 Dory2.0 4B「循环模型」：同一权重跑 1–4 圈换精度**
+   为什么值得知道：12-22 发布开放权重（BF16/NVFP4/GGUF，256K 上下文），共享层块每 token 重复跑最多 4 次、不加参数；NVIDIA 自测 13 项基准均分从 1 圈 43.3 升到 4 圈 58.6，AIME25 74.8→94.6、SWE-bench Verified 47.1→65.5，4 圈输出 token 还少 44%——小模型用推理算力换精度的路线值得盯，均为厂商自测。
+   来源：NVIDIA Research 官方 https://research.nvidia.com/labs/nemotron/dory2.0/
+
+9. **Moonshot Kimi K3.2 Flash 定价 $0.30/$1.20，与 DeepSeek 峰值价一模一样、API 还没开**
+   为什么值得知道：12-22 发布、1M 上下文、原生图片/视频输入，已上 Kimi 应用与 Kimi Code；公布价输入 $0.30、输出 $1.20、缓存命中 $0.006 每百万 token，比自家 K3.1 Pro（$2/$10）便宜 85%/88%，但与 DeepSeek V4.1 Flash 峰值价完全相同，DeepSeek 非峰值还半价（$0.15/$0.60）；Kimi 公开 API 与开源权重都说「未来几周」，现在还买不到。【可实测】
+   来源：Data Studios（核 Moonshot 官方价格页，2026-12-23 读取）https://www.datastudios.org/post/moonshot-ai-kimi-k3-2-flash-1m-context-api-0-30-input-1-20-output
+
+10. **Google 多 agent 系统解 NMR 分子结构：20 题对 19 题，但样本很小**
+    为什么值得知道：Google Research 12-23 公布的科学家引导多 agent 工作流（Gemini 4 Argon + 化学规则 + 谱图模拟验证），20 个 NMRBank 难题 top-1 精确匹配 95%（19/20）、top-3 100%，单 agent+验证器只有 65%、多 agent 无验证器 35%——证明「验证回路」比堆 agent 更关键；但仅 20 题且半数是专挑的难题，不能外推到真实实验室。
+    来源：AitroTools 解读 Google Research 原文（2026-12-23 发布）https://aitrotools.com/google-ai-agents-nmr-molecular-structure-elucidation/
 
 ## 二、技术分享·好实践
 
-> 本周主题很集中：coding agent 的好实践从「写好提示词」转向「搭好护栏和验证」。以下 7 个例子日期为 2026-12-16 至 12-23，均已核实链接可打开；超出 12-20 至 23 窗口的已注明日期。
+> 本期主题：coding agent 的用法从「写清步骤」转向「只给目标 + 给验证手段」，多 agent 并行与护栏仍是主线。以下 7 个例子日期为 2026-12-22 至 12-24，均已打开原文核实。
 
-### 1. Anthropic 官方：最佳实践从提示词搬到 setup（2026-12-16，近一周）
-- 链接：https://claude.dev/blog/rethinking-claude-code-best-practices/
-- 讲了什么：Lydia Hallie 把 Claude Code 用法拆成 steering、approving、checking、orchestrating 四段，主张删掉为旧模型写的 CLAUDE.md 训话（如全大写 IMPORTANT），不可破的规则改用 deny 规则、hook、CI 和 sandbox 强制执行。
-- 为什么有效：钩子是一句可转述的判断——「best practices moved from the prompt to your setup」，且文中给出可直接粘贴进会话的示例提示词，读者能边读边改自己的配置。
-- 可以直接借的一招：发帖时先给一句反常识结论，再附一个读者今天就能跑的命令（如 `/doctor prompt-audit`），把观点变成可验证的动作。
+### 1. Boris Cherny《This is how I use Claude Code today》12 条习惯（X 长帖）
+- 日期：2026-12-23
+- 链接：https://x.com/bcherny/status/2135821781680509089
+- 讲了什么：Claude Code 作者自述一年后工作方式大变——95% 在 Projects、5% 在 Slack 的 Tag，几乎全跑云端，auto mode 全开，给 Claude 一个 verify skill 自检，定期 routines 做删死代码/修 flaky/提速 CI，提示词只给目标不给步骤。
+- 为什么有效：钩子是身份反差——「做这个工具的人已经几乎不开终端了」，再用 95%/5% 这种具体比例把抽象趋势钉死，读者一眼知道旧习惯哪条过期了。
+- 可借的一招：发帖先给一个反直觉的比例或数字结论，再逐条展开；别从功能清单开头。
 
-### 2. Isaac Tonyloi：把官方最佳实践逐节实测一遍（2026-12-22 前后，页面显示 1 day ago）
-- 链接：https://isaactonyloi-it.medium.com/stop-watching-claude-code-work-anthropics-new-best-practices-tested-section-by-section-f26dd94b3692
-- 讲了什么：作者在小 demo 仓库（购物车、折扣模块埋了两个 bug、10 个测试）上逐节复现官方建议，含 auto mode、deny 规则、sandbox 拦截恶意依赖读 `.env` 与联网、锁定验收测试等，并明说没跑的云端部分。
-- 为什么有效：证据形式最强——每条建议都配真实会话动画和前后对照（如 sandbox 开/关时读 `.env`、联网、测试结果三行对比），不是转述官方文档。
-- 可以直接借的一招：借热点文档时不要复述，做「逐节实测 + 故意搞破坏验证护栏」的对照表，并诚实标注没测的部分。
+### 2. SOTAAZ《12 Claude Code Tips From Its Creator, and 50 Runs Testing Two of Them》
+- 日期：2026-12-24
+- 链接：https://sotaaz.com/post/boris-cherny-claude-code-tips-en
+- 讲了什么：不满足于转述 Cherny 的 12 条，挑其中两条（只给目标 vs 写清步骤、给不给验证手段）用 Opus 5.6 / Sonnet 5.6 各跑 50 次实测：结果都满分，但写清步骤的提示词成本是只给目标的 2.2–2.5 倍，不能运行代码时成本是能运行的 1.9–2.0 倍。
+- 为什么有效：证据形式——把名人观点变成可复现的对照实验，连「都做对了、差别只在成本」这种反高潮结论也照实写，可信度反而更高。
+- 可借的一招：引用大号观点时别只转发，自己跑一个小对照（哪怕 5 次）给出成本/时间差，这就是你的增量。
 
-### 3. TadadakCode：Claude Code vs Codex CLI，同题修复、护栏大不同（2026-12-23）
-- 链接：https://tadadakcode.com/posts/claude-code-vs-codex-cli/
-- 讲了什么：同一坏仓库三处 bug，两工具各跑三次都在约 30 秒修好，真正的差别在默认护栏——Codex 默认 OS 沙箱且断网，Claude Code 默认靠第二个模型审查、沙箱需手动开；无权限标志时两者在脚本里都 exit 0 却什么都没改。
-- 为什么有效：结构是「先给短答案，再用一个小实验推翻大家最关心的速度对比」，且明确声明小样本不能给难任务排名，可信度反而更高。
-- 可以直接借的一招：做工具对比先把胜负项测成平局，再把读者没想到的维度（默认权限、exit code 假成功）做成主结论，并附可复制的安全命令。
+### 3. Mark Kendall《When a Plugin Isn't Enough: Moving to Agentic Workflows》
+- 日期：2026-12-24
+- 链接：http://learnteachmaster.org/blog/when-a-plugin-isnt-enough
+- 讲了什么：什么时候该从本地 skill/plugin 升级到无人值守的 agentic workflow——给出 5 个信号（没人盯着、跨会话存活、需要独立身份、需要他人审批、需要留痕）和 3 个不算数的理由，并给出第一个 workflow 的六段形状：Trigger→Agent 提议→代码校验→人审批→代码执行→留记录。
+- 为什么有效：结构——先讲「插件免费给了你什么」（有人盯、权限现成、PR 兜底），再讲升级要自己补齐这些，读者自然接受「没理由就别升级」的克制结论。
+- 可借的一招：写工具推荐时加一节「什么情况不该用它」，克制本身就是差异化。
 
-### 4. Jay Johnson：三个月无人值守 agent 的指令与编排手册（2026-12-21，12-22 更新）
-- 链接：https://jsonj.net/writing/operating-manual/
-- 讲了什么：作者公开自己多 agent 系统的四层指令结构（常驻 directives、按需 reference、agent 定义、run brief）、命令词、验证标签（VERIFIED/UNKNOWN/ASSUMED）、45 分钟 lead timebox 与交接文件，并附清洗过的真实文件样本下载。
-- 为什么有效：每条规则都绑定它诞生的具体事故（如 `pkill -f` 误杀自己 shell、`;` 链把检查失败的代码推上公开仓库），规则因此不是口号而是血泪账。
-- 可以直接借的一招：分享自己的工作流时，每条规矩后面跟一句「这条是被哪次翻车逼出来的」，再给可下载的真实文件，转发和收藏都会更高。
+### 4. Seamlock《Run several Claude Code agents in parallel》
+- 日期：2026-12-24
+- 链接：https://seamlock.io/guides/run-multiple-claude-code-agents-in-parallel
+- 讲了什么：多 agent 并行实操——每个 agent 一个 git worktree、各自装依赖/分端口分数据库、按「碰哪些文件」拆任务而不是按数量、逐个合并且每次合并后跑全量测试。
+- 为什么有效：钩子在开头一句——「搭建只要几分钟，难的是把成果合回来不崩」，直接命中并行用过的人的真实痛点，后文每步都对应这个痛点。
+- 可借的一招：教程开头先说清「难的不是开始，是收尾」，再把步骤按收尾风险排序，读者会觉得你真用过。
 
-### 5. Mirror Code：什么时候简单脚本胜过 AI agent（2026-12-22）
-- 链接：https://mirrorcode.com/blog/when-script-beats-ai-agent/
-- 讲了什么：一家做 agent 的公司反着劝：用五个检查（步骤能否写死、输入形状是否固定、答案是否要精确、出错代价、规则变化频率）判断该用脚本还是 agent，并用每周库存报表做「脚本先行、模型只补摘要一步」的完整例子。
-- 为什么有效：立场反差就是钩子——卖 agent 的人说「你可能还不需要 agent」，且结论可操作：多数真实工作是混合的，逐步骤选工具而非整件事二选一。
-- 可以直接借的一招：对热门概念做「先泼冷水再给判断清单」的帖子，五条检查做成可截图转发的清单，例子只用一个日常场景讲透。
+### 5. AgentBuildersHQ《Agentic Engineering Roadmap: 12 Resources in Watch Order》
+- 日期：2026-12-24
+- 链接：https://www.agentbuildershq.com/blog/agentic-engineering-roadmap
+- 讲了什么：把 12 个免费 agent 学习资源排成 5 步（理解 loop→连工具 MCP→写 skills→自己建 agent→交付真实工作），每步末尾配一个必须动手做完的小任务，并注明链接已于 12 月 24 日逐个核查、运行 agent 本身要花钱需先设上限。
+- 为什么有效：互动设计——不是资源清单，而是「看完这步先做这个，做完才算过」，把收藏型内容变成闯关型内容；还主动标注偏向 Anthropic 的局限。
+- 可借的一招：做合集帖时每条后面加一句「看完立刻做 X」，收藏率之外多一层完成感。
 
-### 6. Vinay Adatiya：别再 vibe-testing，给 coding agent skill 建 eval（2026-12-20）
-- 链接：https://medium.com/@adatiyavinayshaileshbhai/build-a-free-ai-eval-harness-for-coding-agent-skills-7d27ed9cf75c
-- 讲了什么：借 GitHub Copilot Evals 的做法，主张先用只有名字和描述的空 SKILL.md 跑基线，再写 stimuli（不提 skill 名的真实用户请求）和 graders（确定性断言优先），同一套件至少连跑 3 次确认稳定性，文末给 3 分钟 Python 示例。
-- 为什么有效：开头用面包房学徒的比喻把「改完提示词随手测一次就上线」具象化，随后流程图五步把抽象 eval 压成可照抄的顺序。
-- 可以直接借的一招：讲方法论先命名一个坏习惯（如 vibe-testing），再给「空文件先行」的反直觉第一步，读者记住的是那个词和那一步。
+### 6. Pixeldust《How AI Agents Work: A Beginner's Guide》
+- 日期：2026-12-22
+- 链接：https://pixeldust.net/blog/how-ai-agents-work-a-beginners-guide
+- 讲了什么：用「两盏蓝灯、周五前、含运费 60 美元以内」一个购物例子讲清 agent 的 tool calling 循环，并让读者在任意 AI 聊天里用三条消息亲手扮演库存/运费工具复现一遍，还设计了改一个条件看结果怎么变的变体练习。
+- 为什么有效：钩子是一分钱的陷阱——运费加总正好 60 美元，不满足「under $60」，读者先被这个细节勾住，再在亲手复现中理解边界条件为什么重要。
+- 可借的一招：讲概念时设计一个读者能在聊天框里 3 分钟复现的小实验，并埋一个一分钱式的边界陷阱当记忆点。
 
-### 7. Simon Willison / Alex Garcia：用 OpenTelemetry trace 修慢 SQL（2026-12-22）
-- 链接：https://simonwillison.net/2026/Dec/22/
-- 讲了什么：Datasette Advent 第 22 天视频里，Alex Garcia 用 Datasette 的 OpenTelemetry 支持追踪一个建在 700 万航班数据上的仪表盘慢查询，最后用索引修好，并介绍本地查看、OTLP 导出、JSON/Parquet 导出三个插件。
-- 为什么有效：这是「日更小演示」的范本——一个真实数据量（700 万行）、一个具体问题（慢 SQL）、一条完整链路（trace 定位到索引修复），不讲概念讲现场。
-- 可以直接借的一招：把工具分享做成连续小系列，每天只演示一个功能配一个真实数据集，单条短、系列本身成为关注理由。
+### 7. TechMeasured《n8n opens Werk…What it does, and the limits》
+- 日期：2026-12-22（页面 Published 2026-12-22T04:30:00+00:00；Werk 于 12 月 21 日发布）
+- 链接：https://techmeasured.com/repos/n8n-werk-open-source-agent-workspace-mac-apache-2-research-preview-what-it-does-limits
+- 讲了什么：n8n 把内部 coding-agent 工作台 Werk 以 Apache 2.0 开源（60+ 员工日常在用、自带 harness、worktree 线程、定时 bots），作者克隆仓库核查后指出：宣称跑赢 Claude Code/Codex 的 benchmark 没有给出分数与方法、仅 Mac、用量数据默认开启。
+- 为什么有效：证据形式——「我们克隆了仓库、没构建运行」先把核查边界说清，再用提交历史（1656 次提交、约 1370 次出自一位工程师）等可查数字替代形容词，捧和踩都有出处。
+- 可借的一招：评新工具时先声明你查到了哪一步、没查哪一步，再给可核查的仓库数字，比「很强/很弱」更耐看。
