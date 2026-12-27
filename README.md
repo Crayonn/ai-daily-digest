@@ -3,6 +3,7 @@
 每天一条 AI 早报，一个文件存一天。
 
 ## 归档
+- [2026-12-27](https://crayonn.github.io/ai-daily-digest/digests/2026-12-27.html)
 - [2026-12-26](https://crayonn.github.io/ai-daily-digest/digests/2026-12-26.html)
 - [2026-12-25](https://crayonn.github.io/ai-daily-digest/digests/2026-12-25.html)
 - [2026-12-24](https://crayonn.github.io/ai-daily-digest/digests/2026-12-24.html)
