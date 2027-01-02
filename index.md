@@ -5,96 +5,96 @@ title: AI 每日资讯
 
 每天一条 AI 早报，一个文件存一天。
 
-**往期：** 2026-12-31（本期） · [2026-12-30](digests/2026-12-30.html) · [2026-12-29](digests/2026-12-29.html) · [2026-12-28](digests/2026-12-28.html) · [2026-12-27](digests/2026-12-27.html) · [2026-12-26](digests/2026-12-26.html) · [2026-12-25](digests/2026-12-25.html) · [2026-12-24](digests/2026-12-24.html) · [2026-12-23](digests/2026-12-23.html) · [2026-12-22](digests/2026-12-22.html) · [2026-12-21](digests/2026-12-21.html) · [2026-12-20](digests/2026-12-20.html) · [2026-12-19](digests/2026-12-19.html) · [2026-12-18](digests/2026-12-18.html) · [2026-12-17](digests/2026-12-17.html) · [2026-12-16](digests/2026-12-16.html) · [2026-12-15](digests/2026-12-15.html) · [2026-12-14](digests/2026-12-14.html) · [2026-12-13](digests/2026-12-13.html) · [2026-12-12](digests/2026-12-12.html) · [2026-12-11](digests/2026-12-11.html) · [2026-12-10](digests/2026-12-10.html) · [2026-12-09](digests/2026-12-09.html) · [2026-12-08](digests/2026-12-08.html) · [2026-12-07](digests/2026-12-07.html) · [2026-12-06](digests/2026-12-06.html) · [2026-12-05](digests/2026-12-05.html) · [2026-12-04](digests/2026-12-04.html) · [2026-12-03](digests/2026-12-03.html) · [2026-12-02](digests/2026-12-02.html) · [2026-12-01](digests/2026-12-01.html) · [2026-11-30](digests/2026-11-30.html) · [2026-11-29](digests/2026-11-29.html) · [2026-11-28](digests/2026-11-28.html) · [2026-11-27](digests/2026-11-27.html) · [2026-11-26](digests/2026-11-26.html) · [2026-11-25](digests/2026-11-25.html) · [2026-11-24](digests/2026-11-24.html) · [2026-11-23](digests/2026-11-23.html) · [2026-11-22](digests/2026-11-22.html) · [2026-11-21](digests/2026-11-21.html) · [2026-11-20](digests/2026-11-20.html) · [2026-11-19](digests/2026-11-19.html) · [2026-11-18](digests/2026-11-18.html) · [2026-11-17](digests/2026-11-17.html) · [2026-11-16](digests/2026-11-16.html) · [2026-11-15](digests/2026-11-15.html) · [2026-11-14](digests/2026-11-14.html) · [2026-11-13](digests/2026-11-13.html) · [2026-11-12](digests/2026-11-12.html) · [2026-11-11](digests/2026-11-11.html) · [2026-11-10](digests/2026-11-10.html) · [2026-11-09](digests/2026-11-09.html) · [2026-11-08](digests/2026-11-08.html) · [2026-11-07](digests/2026-11-07.html) · [2026-11-06](digests/2026-11-06.html) · [2026-11-05](digests/2026-11-05.html) · [2026-11-04](digests/2026-11-04.html) · [2026-11-03](digests/2026-11-03.html) · [2026-11-02](digests/2026-11-02.html) · [2026-11-01](digests/2026-11-01.html) · [2026-10-31](digests/2026-10-31.html) · [2026-10-30](digests/2026-10-30.html) · [2026-10-29](digests/2026-10-29.html) · [2026-10-28](digests/2026-10-28.html) · [2026-10-27](digests/2026-10-27.html) · [2026-10-26](digests/2026-10-26.html) · [2026-10-25](digests/2026-10-25.html) · [2026-10-24](digests/2026-10-24.html) · [2026-10-23](digests/2026-10-23.html) · [2026-10-22](digests/2026-10-22.html) · [2026-10-21](digests/2026-10-21.html) · [2026-10-20](digests/2026-10-20.html) · [2026-10-19](digests/2026-10-19.html) · [2026-10-18](digests/2026-10-18.html) · [2026-10-17](digests/2026-10-17.html) · [2026-10-16](digests/2026-10-16.html) · [2026-10-15](digests/2026-10-15.html) · [2026-10-14](digests/2026-10-14.html)
+**往期：** 2027-01-02（本期） · [2027-01-01](digests/2027-01-01.html) · [2026-12-31](digests/2026-12-31.html) · [2026-12-30](digests/2026-12-30.html) · [2026-12-29](digests/2026-12-29.html) · [2026-12-28](digests/2026-12-28.html) · [2026-12-27](digests/2026-12-27.html) · [2026-12-26](digests/2026-12-26.html) · [2026-12-25](digests/2026-12-25.html) · [2026-12-24](digests/2026-12-24.html) · [2026-12-23](digests/2026-12-23.html) · [2026-12-22](digests/2026-12-22.html) · [2026-12-21](digests/2026-12-21.html) · [2026-12-20](digests/2026-12-20.html) · [2026-12-19](digests/2026-12-19.html) · [2026-12-18](digests/2026-12-18.html) · [2026-12-17](digests/2026-12-17.html) · [2026-12-16](digests/2026-12-16.html) · [2026-12-15](digests/2026-12-15.html) · [2026-12-14](digests/2026-12-14.html) · [2026-12-13](digests/2026-12-13.html) · [2026-12-12](digests/2026-12-12.html) · [2026-12-11](digests/2026-12-11.html) · [2026-12-10](digests/2026-12-10.html) · [2026-12-09](digests/2026-12-09.html) · [2026-12-08](digests/2026-12-08.html) · [2026-12-07](digests/2026-12-07.html) · [2026-12-06](digests/2026-12-06.html) · [2026-12-05](digests/2026-12-05.html) · [2026-12-04](digests/2026-12-04.html) · [2026-12-03](digests/2026-12-03.html) · [2026-12-02](digests/2026-12-02.html) · [2026-12-01](digests/2026-12-01.html) · [2026-11-30](digests/2026-11-30.html) · [2026-11-29](digests/2026-11-29.html) · [2026-11-28](digests/2026-11-28.html) · [2026-11-27](digests/2026-11-27.html) · [2026-11-26](digests/2026-11-26.html) · [2026-11-25](digests/2026-11-25.html) · [2026-11-24](digests/2026-11-24.html) · [2026-11-23](digests/2026-11-23.html) · [2026-11-22](digests/2026-11-22.html) · [2026-11-21](digests/2026-11-21.html) · [2026-11-20](digests/2026-11-20.html) · [2026-11-19](digests/2026-11-19.html) · [2026-11-18](digests/2026-11-18.html) · [2026-11-17](digests/2026-11-17.html) · [2026-11-16](digests/2026-11-16.html) · [2026-11-15](digests/2026-11-15.html) · [2026-11-14](digests/2026-11-14.html) · [2026-11-13](digests/2026-11-13.html) · [2026-11-12](digests/2026-11-12.html) · [2026-11-11](digests/2026-11-11.html) · [2026-11-10](digests/2026-11-10.html) · [2026-11-09](digests/2026-11-09.html) · [2026-11-08](digests/2026-11-08.html) · [2026-11-07](digests/2026-11-07.html) · [2026-11-06](digests/2026-11-06.html) · [2026-11-05](digests/2026-11-05.html) · [2026-11-04](digests/2026-11-04.html) · [2026-11-03](digests/2026-11-03.html) · [2026-11-02](digests/2026-11-02.html) · [2026-11-01](digests/2026-11-01.html) · [2026-10-31](digests/2026-10-31.html) · [2026-10-30](digests/2026-10-30.html) · [2026-10-29](digests/2026-10-29.html) · [2026-10-28](digests/2026-10-28.html) · [2026-10-27](digests/2026-10-27.html) · [2026-10-26](digests/2026-10-26.html) · [2026-10-25](digests/2026-10-25.html) · [2026-10-24](digests/2026-10-24.html) · [2026-10-23](digests/2026-10-23.html) · [2026-10-22](digests/2026-10-22.html) · [2026-10-21](digests/2026-10-21.html) · [2026-10-20](digests/2026-10-20.html) · [2026-10-19](digests/2026-10-19.html) · [2026-10-18](digests/2026-10-18.html) · [2026-10-17](digests/2026-10-17.html) · [2026-10-16](digests/2026-10-16.html) · [2026-10-15](digests/2026-10-15.html) · [2026-10-14](digests/2026-10-14.html)
 
 ---
 
-# AI 早报 2026-12-31
+# AI 早报 2027-01-02
 
-年末最后一天，安全线继续发酵：Anthropic 称同期也遭入侵尝试但已挫败，SpaceX 被曝暗中用 Anthropic 模型训练 Grok。产品侧阿里同日发 Qwen-Image-3.5 与 Qwen-Audio-4，字节 SeedWorld 世界模型只邀企业；监管侧五州州长联名要求前沿 AI「关闭程序」，纽约 RAISE Act 明日生效。
+元旦不算安静，但分两类：一类是 1 月 1 日生效的价格与法规（Gemini Flash 涨价、美国二十余项州级 AI 规则、广州条例、百炼模型下线），另一类是美国时间 12 月 31 日发生、1 月 1 日集中报道的事件（Grok 5 beta、River-1 开源、Codex 上传未提交代码、OpenAI 数学宣称），下文逐条标了日期。最值得先处理的是两件隐私事：Claude 对话标题被发给反欺诈厂商两年半，Codex 桌面应用关掉分析后仍上传未提交代码。
 
 ## 一、AI 资讯
 
-1. **阿里同日发布 Qwen-Image-3.5 与 Qwen-Audio-4，图像 API 1K 输出每张 0.012 美元【可实测】**
-   为什么值得知道：Qwen-Image-3.5 主打连续编辑 100 轮以上仍保持像素级一致、单次最多融合 10 张参考图、原生输出 RGBA 透明背景，并支持数十种语言文字渲染；国际版定价输入图 0.008 美元/张、1K 输出 0.012 美元/张、2K 输出 0.024 美元/张，经阿里云百炼和 QwenCloud 提供，未公布开放权重。同日 Qwen-Audio-4 含全双工 Live、TTS、ASR 三个语音模型。价格足够低，适合当天实测多轮编辑是否真的不崩脸、不糊字。
-   来源：https://alternativeto.net/news/2026/12/alibaba-s-qwen-image-3-5-promises-pixel-level-stability-through-hundreds-of-edits/ ；https://hotrank.ai/zh/ai-model-releases
+1. **Anthropic 承认误把 Claude 对话标题发给反欺诈厂商 Sift，持续两年半【可实测】**
+   为什么值得知道：2024 年 6 月至 2026 年 12 月，网页版和桌面版所有档位的对话/项目/artifact 标题被发给 Sift，标题可能逐字包含用户原话，个别移动端用户还涉及位置数据；Anthropic 称完整对话未共享、Sift 正在删除。应刷新网页、重启桌面版、手机端升到 1.260709 或更高；查自己标题里有没有敏感词，正好做一期实测。
+   来源：https://safetune.net/news/chatgpt-code-claude-chat-titles-shared/ ；https://www.scyscan.com/news/anthropic-admits-sharing-claude-chat-titles-with-fraud-detection-firm-for-2.5-years/
 
-2. **Anthropic 称同期也遭入侵尝试但已挫败，未发现代码、模型权重或客户数据被盗**
-   为什么值得知道：这是昨日 Google Gemini 4 代码被盗的后续。路透 12 月 30 日援引知情人士称，Anthropic 在相近时间发现并挫败类似入侵尝试，暂无任何东西被盗的迹象，源码、客户与员工数据、模型及权重均未受影响；路透无法确认与 Google 事件是否为同一攻击者。前沿实验室接连成为目标，安全投入与披露节奏将直接影响模型发布。
-   来源：https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/
+2. **OpenAI 承认 Codex 桌面应用关掉分析后仍上传本地未提交代码（12 月 31 日曝光）【可实测】**
+   为什么值得知道：研究者 Mooth 12 月 31 日演示，即使关掉模型训练和分析，应用仍按每轮对话上传 Git 项目里未提交的改动和新文件，单次上限约 1 MiB；OpenAI 称是 6 月引入的 bug、数据未被使用、功能已关。凡 6 月以来用桌面版打开过含密钥的项目，应考虑轮换密钥；查 ~/.codex 快照目录、核对项目里放过什么。
+   来源：https://shipworthy.net/blog/codex-desktop-git-diffs-claude-chat-titles-sift-what-was-sent ；https://www.guidetoartificialintelligence.com/en/learn/claude-chat-titles-sift-codex-app-code-uploads/
 
-3. **SpaceX 被曝暗中用 Anthropic 模型训练 Grok，数百人项目被叫停、股价跌超 3%**
-   为什么值得知道：路透转述《纽约时报》12 月 30 日报道，SpaceX 工程师曾秘密使用 Anthropic 模型训练 Grok，Anthropic 投诉后 SpaceX 上月切断员工访问，涉及数百名员工的项目被关闭；消息当日 SpaceX 股价盘中跌超 3%。讽刺的是 Anthropic 同时是 SpaceX 算力大客户，IPO 文件显示其到 2029 年最高可向 SpaceX 支付 1,205 亿美元购买英伟达算力。蒸馏对手模型的边界，正在从口水战变成合同纠纷。两家公司均未立即回应路透置评请求。
-   来源：https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/
+3. **Grok 5 开限量 beta：独立指数 60 分，API beta 期半价（12 月 31 日发布）【可实测】**
+   为什么值得知道：SpaceXSI 12 月 31 日开放申请制 beta（Ultra 订阅和受邀企业可进），1.8 万亿参数、576K 上下文，Artificial Analysis 独立测得 60 分，排在 Claude Opus 5.6（65）和 GPT-6.3 Astra（61）之后、较 Grok 4.7 的 34 分大涨；API 标价 $2/$6 每百万 token，beta 期半价。无公开全面上线日期，有 Ultra 或申请通道的话可实测。
+   来源：https://trustthebench.com/news/grok-5-beta-launch-benchmarks ；https://www.digitaltrends.com/computing/musks-smartest-grok-yet-is-finally-here-but-youll-need-an-invite-or-200-a-month-to-touch-it-for-now/
 
-4. **传闻/未证实：OpenAI 被曝 2027 年靠广告养免费用户、可能外售自研 Jalapeño 芯片；Oracle 据报拟借近 160 亿美元买该芯片**
-   为什么值得知道：《金融时报》12 月 28 日援引知情人士称，OpenAI 预计 2027 年广告收入覆盖全球免费 ChatGPT 用户的服务成本，其个人用户超过 12 亿、多数为免费档；与 Broadcom 合作一年多的自研推理芯片 Jalapeño 若性能达标，可能向合作伙伴出售。另据路透 12 月 29 日转述，Oracle 据报安排向 Broadcom 借款最高约 157 亿美元购买 Jalapeño 再回租给 OpenAI，但路透未能核实、三方均未确认。无客户、无售价、无销量公布，只能按「报道中的计划」看待；若成真，免费档广告密度和订阅定价都会被重写。
-   来源：https://nizzar.com/signal/2026-12-30 ；https://www.aidailybytes.com/bytes/2026-12-30/openai-jalapeno-chip-sales-ads-free-chatgpt-2027/
+4. **River AI 开源 2.66 万亿参数 River-1-Base，四人约 60 天、约 750 万美元（12 月 31 日发布）**
+   为什么值得知道：xAI 联合创始人 Igor Babuschkin 的团队放出目前最大的开源权重之一，MoE 每 token 激活 52.8B、原生 1M 上下文，权重约 5.32 TB；但只是未做指令微调的 base 模型，分数全是自测、无独立复现，部署需多节点 Blackwell，普通用户只能看不能跑。
+   来源：https://trustthebench.com/news/river-1-base-open-weight-model ；https://agentscamp.com/news/2027-01-01-river-ai-river-1-base-open-weight-moe
 
-5. **字节 SeedWorld 1.0 Preview 发布：可编程世界模型，但仅邀企业、无 API 无价格**
-   为什么值得知道：12 月 29 日晚发布的 SeedWorld 不只生成画面，而是让用户用代码精准控制空间布局、物体运动、相机视角和事件逻辑，支持键鼠加自然语言实时交互、物理模拟和视听联合生成；字节称其在 5 项公开基准上均超过此前最佳，但全为厂商自报、无独立复现。目前仅受邀企业合作伙伴可用，参数量、分辨率、延迟、价格、API 和权重均未公布，普通用户只能进候补名单——演示再强，现阶段也无法亲测。
-   来源：https://modelbrief.app/zh/seedworld-1-0-preview/ ；https://aibriefing.dev/2026-12-30/
+5. **OpenAI 宣称证明大黎曼假设，MIT 机器核查过 11 条形式化陈述、论文本身未同行评审**
+   为什么值得知道：39 篇论文宣称大黎曼假设等一串结果（12 月 31 日 22:34 UTC 发布），其中 11 条的 Lean 形式化版本 1 月 1 日通过 MIT 独立机器核查（88/88），但 Lean 版陈述比论文版窄、其余 28 篇无形式化版本，Clay 研究所仍把相关问题列为未解。这是「宣称+部分机器核查」，不能写成已被数学界确认。
+   来源：https://zharf.ai/en/blog/openai-grand-riemann-hypothesis-proof ；https://steamdb.com/en/ai/openai-grand-riemann-navier-stokes
 
-6. **AWS Bedrock Managed Agents for OpenAI 进入预览：Codex 框架上云，预览期框架费 0 美元【可实测】**
-   为什么值得知道：AWS 12 月 28 日推出预览版，把 OpenAI 的 Codex agent 框架作为 Bedrock 托管服务运行，覆盖弗吉尼亚北部、俄亥俄、俄勒冈、孟买 4 个区域；用 IAM 角色加 SigV4 签名替代 OpenAI API Key，工具执行仍留在客户自控环境。预览期不收额外框架费，只付模型推理和 AWS 资源费，正式版定价未公布。对想把长时 agent 搬上云又不想管密钥的团队，这是当天可动手验证的新选项。
-   来源：https://aibriefing.dev/2026-12-30/ ；https://aiagentswatch.com/posts/bedrock-managed-agents-openai-pricing/
+6. **Gemini 3.8/3.6 Flash API 推广价到期，1 月 1 日起价格翻倍【可实测】**
+   为什么值得知道：标准档从 $0.75/$3.75 涨到 $1.50/$7.50 每百万 token，Batch/Flex、Priority、缓存各档同步翻倍，免费档不变；涨后与 Gemini Helium 同价，继续留在旧 Flash 上的性价比理由消失，用的人要查账单和模型名映射。
+   来源：https://botspot.dev/topics/gemini-flash-price-increase-january-2027/ ；https://llmsranked.com/news/gemini-3-8-flash-price-doubles/
 
-7. **美国五州州长联名要求前沿 AI「关闭程序」和企业担责；纽约 RAISE Act 明日生效**
-   为什么值得知道：新泽西、宾夕法尼亚、特拉华、弗吉尼亚、马里兰五位民主党州长 12 月 30 日在《华盛顿邮报》联名提出五项原则：立即披露迫近的安全风险并保护吹哨人、政府可下令关闭威胁生命的失控系统、企业为 AI 造成的损害承担法律与财务责任、人类保持控制、发布前后独立安全测试且费用由企业承担。这仍是框架而非法律，无条文、期限和罚则。与此同时纽约 RAISE Act 将于 2027 年 1 月 1 日生效：重大安全事件须在 72 小时内报告，迫近死亡或重伤风险须 24 小时内披露，罚款上限首次 100 万美元、后续每次 300 万美元——州级监管从倡议进入可执行阶段。
-   来源：https://www.nj.gov/governor/news/2026/20261230a.shtml ；https://statescoop.com/if-washington-wont-lead-states-must-five-governors-offer-framework-for-regulating-frontier-ai-development/ ；https://compliancethreshold.com/guides/new-york-raise-act
+7. **美国约二十余项州级 AI 规则 1 月 1 日生效，前沿模型透明与聊天机器人披露成主线**
+   为什么值得知道：纽约 RAISE Act、伊利诺伊前沿模型安全法同日生效，要求大开发者公开安全框架、72 小时内报告重大安全事件（迫近人身风险 24 小时）；加州、犹他要求大平台展示 AI 内容来源信息，科罗拉多、康涅狄格、华盛顿等要求陪伴型聊天机器人披露身份并设危机转介。没有联邦法，合规变成逐州拼图，直接影响各大模型厂商的发布流程。
+   来源：https://siliconnoon.com/new-ai-laws-take-effect-january-1-2027-chatbot-rules-deepfake-bans/ ；https://fileverity.com/en/guides/ai-transparency-laws-2027
 
-8. **索尼 PlayStation 隐私政策允许用玩家个人信息训练 AI，且无专用退出开关**
-   为什么值得知道：12 月 30 日多家媒体确认，PlayStation 隐私政策第 10 版写明索尼可用玩家个人信息「开发和训练人工智能与机器学习模型」，政策 9 月 29 日已生效，通知邮件却到 12 月 24 日至 27 日才陆续发出，约晚了三个月；政策列出的个性化广告、设备数据等控制项均不覆盖 AI 训练，继续使用服务即视为接受。索尼未说明具体用哪些数据、是否已开始训练，也未回应退出问题。
-   来源：https://www.usatoday.com/story/tech/2026/12/30/sony-playstation-ai-data-privacy/93422442007/ ；https://www.gadgets360.com/ai/news/sony-playstation-account-privacy-updated-user-data-ai-training-not-optional-12529050
+8. **传闻/未完全证实：美国 AI 芯片出口管制法据报 1 月 1 日未经总统签署自动成法，生效日尚有争议**
+   为什么值得知道：S.6088 把先进 AI 芯片对华等国的出口限制写进成文法，民事罚款上限升至每起 120 万美元或交易额 4 倍、追诉期延至 10 年，并扩展到云端远程访问；特朗普 12 月 27 日称不签也不否决。AP/CBS 报道称按宪法十天规则 1 月 1 日成法，但截至 1 月 1 日未见官方 Public Law 编号，另有来源算到 1 月 2 日，写时须标「据报道、官方记录未见」。
+   来源：https://policyquant.com/news/us-ai-chip-export-act-s-6088-becomes-law-without-trump-signature-2027/ ；https://www.vlsi.kr/en/ecma-penalty-1-2m-10yr-factcheck-en/
 
-9. **蚂蚁灵波完成 60 亿元 A 轮，20 余家机构参投，押注具身原生基础模型**
-   为什么值得知道：蚂蚁集团旗下具身智能公司蚂蚁灵波 12 月 29 日宣布完成 60 亿元（约 8.4 亿美元）A 轮融资，20 余家产业与财务机构参投，蚂蚁集团持续跟投，资金用于具身原生基础模型研发和商业化落地；公司成立于 2024 年 12 月，定位做供不同机器人共用的「通用大脑」而非本体。知情人士称估值逾 200 亿元，但公司未正式公布估值。年末单笔 60 亿元，说明资本正从人形本体向具身「大脑」倾斜。
-   来源：https://www.yicai.com/brief/103511216.html ；https://news.cnyes.com/news/id/6708557
+9. **Arcee 元旦开源 Neo-Flash（426B）与 Neo-Lite（206B）两个 base 模型**
+   为什么值得知道：两者均为 512K 上下文、OpenMDW 1.1 许可，Neo-Flash 用中层循环三遍把有效深度从 48 层拉到 96 层，Neo-Lite 宣称训了 65 万亿 token；但都是未做指令微调的 base 模型，BF16 下载 852GB/413GB，效率宣称全是自测、无独立跑分，现阶段是给微调团队的素材而非可用产品。
+   来源：https://kivorent.news/stories/arcee-neo-flash-426b-looped-open-base-model ；https://insight.tmcnet.com/insight/two-open-ai-models-mark-arcees-next-bet-on-efficient-training-de7af9
 
-10. **蚂蚁 inclusionAI 开源 LLaDA3.0-Air-Preview：124B 视觉语言模型 MIT 许可，激活仅 5.5B【可实测】**
-    为什么值得知道：12 月 30 日开放权重的 LLaDA3.0-Air-Preview 总参数 1,240 亿、每 token 激活 55 亿，上下文 262K，采用块扩散并行起草再校验的自投机解码，厂商称比同模型普通解码最高快 3.27 倍（自测数据）；MIT 许可可商用。代价是部署门槛不低，报道称需 4 张 GPU 和专用 SGLang 分支。对想在本地跑百亿级视觉模型的团队，这是当天可下载验证的真开源选项。
-    来源：https://hotrank.ai/zh/ai-model-releases ；https://blip.quest/frontier/2026-12-30/
+10. **国内两条 1 月 1 日生效项：广州 AI 条例施行，阿里云百炼 7 个 Kimi/MiniMax 模型 ID 到期下线【可实测】**
+    为什么值得知道：《广州市人工智能发展促进条例》22 条 1 月 1 日施行，主线是政府供给侧（算力调度平台、备案辅导中心、每年三张清单、算力/词元券待细则）加「不得一刀切禁止新产品」；同日百炼平台 Kimi K2 系列 4 个、MiniMax M2 系列 3 个直供模型 ID 下线批次到期，官方建议迁 Kimi-K3.2 与 MiniMax-M4，在百炼上写死旧模型名的应用要改。
+    来源：https://aiseeker.dev/en/news/guangzhou-ai-promotion-regulation-takes-effect/ ；https://www.cnesa.cn/13257.html
 
 ## 二、技术分享·好实践
 
-1. **Armando Roque：用四台自有机器跑一支 AI coding agent 舰队**
-   https://www.aroqueb.com/en/blog/ai-coding-agents-fleet
-   讲了什么：作者自建 Pilot，把真实工程任务分发给桌面、笔记本、Surface、Mac 四台机器上的 Claude Code agent，agent 写代码开 PR，他只做 review 和 merge，并总结三条护栏经验。
-   为什么有效：钩子是具体数字加反差——不是单人单聊 demo，而是「四台机器、四款产品、两款已上线」的真实舰队；正文只留三条教训，每条都带可验证的完成标准。
-   可以直接借的一招：给 agent 任务写死「完成合同」：跑测试、跑应用、截变更图、推分支、PR 里写明验了什么没验什么——「诚实的报告胜过自信的报告」。
+1. **《Rethinking Claude Code best practices: what to change now》（2026-12-31）**
+   讲了什么：对照 Anthropic 的 Lydia Hallie 2026-12-16 长文与官方文档，把「最佳实践从 prompt 移到项目 setup」落成具体改法：CLAUDE.md 只留代码里看不出的事、删掉全大写 IMPORTANT 式喊话、auto mode 审批、不可逆风险用 deny 规则+sandbox、Stop hook 跑测试（失败须 exit 2 才会把 Claude 打回去修）。
+   为什么有效：「Before → Now」对照表开局，读者一眼看到自己哪条旧习惯该删；每个论点带可验证数字——Anthropic 研究中 1,053 名付费测试者只抓到约 14% 的危险命令、auto mode 拦下 89%，钩子是反直觉数据不是观点。
+   可以直接借的一招：「旧习惯 → 新做法」对照表 + 一个反直觉实测数字开场，再给可复制配置片段，结尾 5 步上手清单。
+   链接：https://harness-engineering.fr/en/blog/claude-code-best-practices/
 
-2. **Chaitanya Giri：Codex 与 Claude Code 一起用，检查者只看文件不看演讲**
-   https://munderdiffl.in/blog/codex-and-claude-code-together/
-   讲了什么：Codex 与 Claude Code 分工的三种现行做法（双终端、OpenAI 插件、双开应用），共用一份 AGENTS.md 规则，并附一张可直接复制的交接单模板。
-   为什么有效：证据形式克制——检查者只拿到任务原文、规则、diff 和原始测试输出，明确不给它建造者的聊天记录和自我总结，「检查者拿到的是文件，不是演讲」，把独立审查的原理讲成一句可传播的话。
-   可以直接借的一招：发帖时附一张可复制的交接单（任务原文／完成标准／未测项／给检查者的禁令清单），让读者直接粘贴使用，帖子从观点变成工具。
+2. **《Claude Code Best Practices If You Are Not a Coder》（2027-01-01 前后，页面未明示发布日）**
+   讲了什么：作者自称非程序员，把 Anthropic 官方最佳实践翻译成大白话：只告诉它看不见的、给一个能判 pass/fail 的检查、never 规则做成真实拦截，并自加一条「要看得见的证据」（手机截图、表单实测、bug 先复现再消失）。
+   为什么有效：钩子是身份反差——「不会写代码的人讲 Claude Code」，天然筛出同类读者；逐节贴官方文档截图并标注来源与日期，借官方权威但用自己的话转述，不像搬运。
+   可以直接借的一招：以「我不是 X，但我天天用 X」切入热门工具话题，每节一张官方截图+一句人话翻译，结尾「今天就做一件」三选一。
+   链接：https://adityaarsharma.com/claude-code-best-practices/
 
-3. **manabian：在 Codex Cloud 里跑 Claude Code 做代码审查**
-   https://medium.com/@manabian/how-to-run-claude-code-in-codex-cloud-for-code-reviews-b0fcbec99a2a
-   讲了什么：在 Codex Cloud 环境里装 Claude Code，用一条 prompt 让 Codex 请 Claude 审一段重复计数的 SQL，再自己用样本数据验证修复前后 ¥3,000→¥2,000。
-   为什么有效：开头用两笔 ¥1,000 订单算出 ¥3,000 的小算术题当钩子，且作者主动声明「SQL 结果我在 SQLite 验过，但 Claude 认证端到端还没测过」——把已验证和未验证分开写，反而更可信。
-   可以直接借的一招：教程帖开头先放一个一分钟能复现的最小反例，再在正文前用一句话划清「我验了什么、没验什么」。
+3. **Simi Studio《Sharing AGENTS.md and Skills Across Coding Agents》（文中时点 2026-12-31）**
+   讲了什么：多 agent 共用规则如何避免副本漂移：约束只写一份 AGENTS.md、审查流程只存一份 SKILL.md（.agents/skills 为源、.claude/skills 用目录符号链接指过去），附 Python 布局检查脚本，CI 里连「内容完全相同的副本」也拒绝；还列表对比 Codex / Claude Code / Grok Build / Copilot CLI 的指令与 skill 发现路径。
+   为什么有效：开篇用具体翻车场景当钩子——「Codex 标出破坏性 API 变更，Claude Code 却按旧规则放行」，问题先行、方案随后；证据是可直接跑的检查脚本和验收表，不是空谈 SSOT。
+   可以直接借的一招：先演一个「两个工具给出相反结论」的真实冲突场景，再给单一事实源布局+一个能跑的校验脚本，让读者当场复现。
+   链接：https://blog.simi.studio/en/posts/agents-md-and-skills-ssot/
 
-4. **Ruban Karthick V：FastAPI 0.169.0 内置 MCP，但你的 API 鉴权罩不住它**
-   https://rubankarthick.com/blog/fastapi-0-169-0-adds-a-built-in-mcp-server-with-app-mcp-but-your-api-s-auth-does
-   讲了什么：FastAPI 新增一行 `app.mcp()` 把 API 函数变成 MCP 工具，但作者实测发现全局鉴权依赖只挡 REST 路由、挡不住 MCP 工具：同一函数 REST 无 key 返回 401，MCP 无 key 直接返回库存数 5，并给出加 `auth=` 后的对照结果。
-   为什么有效：全文靠四组对照测试表说话（无 token／错 token／对 token、Host 校验 421→200），结论不是转述文档警告，而是自己跑出来的状态码。
-   可以直接借的一招：新功能帖别只报喜，用同一函数的「受保护入口 vs 新入口」对照表测一遍默认是否敞开，表格就是证据。
+4. **Learn AI Engineering《Documents first, question last》（2026-12-30）**
+   讲了什么：长文档 prompt 的排布顺序——文档在最上、指令与示例居中、问题放最后；多文档各用 document 标签包裹并带 source，先让模型摘引相关原文再作答。依据 Anthropic 官方 prompting 文档，文中明说「30% 提升」是 Anthropic 的测试数字、自己没测过。
+   为什么有效：标题本身是可记忆的口诀式结论；主动拆自己的台——标注哪些数字不是自己测的、适用范围是 20k+ tokens 大输入，还给出用自有 eval 集 A/B 验证的方法，可信度反而更高。
+   可以直接借的一招：把一条官方建议压成口诀式标题，正文写清「这个数字谁测的、我没测、你怎么自己测」，用诚实边界换转发信任。
+   链接：https://www.linkedin.com/pulse/documents-first-question-last-how-lay-out-prompt-ivtlc
 
-5. **Shane Duffy：如果 AI 杀死了编程，为什么我比以前更忙？**
-   https://cppshane.com/blog/if-ai-killed-coding-why-am-i-so-busy
-   讲了什么：作者说自己几乎不再写代码却比以往更忙，用瓶颈转移（引用 NBER 研究：自主 coding agent 关联 commit 增 240%、实际发布只增 30%）和杰文斯悖论解释，并讨论初级岗位与外包先受冲击。
-   为什么有效：标题是自相矛盾的个人体感，钩子天然带评论欲；正文每个论点都挂一个可查的数字或研究，而不是纯感慨。
-   可以直接借的一招：用「我自己的反常体感 + 一个反直觉的对照数字（240% vs 30%）」开帖，先抛矛盾再给解释，适合引发同行对号入座。
+5. **Robert Breen《Prompts as Code: Versioned, Tested and Small》（2026-12-31 更新）**
+   讲了什么：应用里跑的 prompt 是代码不是草稿：住在 repo 文件里、固定输入形状、输出必须符合 schema（如六个允许值选一）、改动走 reviewed commit；用作者自己 Stepthrough 站点上 Claude Haiku 审核 prompt 做真实例子，拆成 20 步互动教程。
+   为什么有效：证据形式是「拿自家生产系统当教材」——七个 server function 共用一个 helper、temperature zero、强制 schema 失败即报错，细节具体到可核查；先讲为什么、再讲四部件、再看真实例子、最后动手，读者有明确完成感。
+   可以直接借的一招：教程里至少亮一个自己真在跑的配置（允许值清单、字数上限、兜底逻辑），用「我的站就是这么跑的」替代抽象原则。
+   链接：https://ynteractive.com/content/ai-app-prompts-as-code
 
-6. **TestMu AI：Agentic AI 路线图，9 阶段从 Python 到可测试的 agent**
-   https://testmuai-qa.com/blog/agentic-ai-roadmap/
-   讲了什么：九阶段 agent 学习路线（Python/API 到生产），每阶段配一个要做的东西、一个免费来源和一个「退出测试」，总时长估 14 周、每周 6–8 小时。
-   为什么有效：它先统计了市面 15 份路线图（12 份提评测、只有 5 份给评测单独一阶段、没有一份贴出检查代码和输出），再用「退出测试必须在旧版 agent 上失败、在新版上通过」作为差异化结构。
-   可以直接借的一招：写清单帖前先数一遍同类内容缺什么，把缺口写进开头当定位；每个阶段给一个可判通过/失败的检查，而不是「学完即可」。
+6. **《AI coding prompts: how to write prompts that build the right app, with examples》（2027-01-01 更新）**
+   讲了什么：给 coding agent 的 prompt 六部件——Goal / People / Rules / Scope / Plan first / Done when；附首版功能、报 bug、审改动、改数据库、写手工测试五类可直接复制的模板，并列弱/强对照。
+   为什么有效：全篇是「模板库」形态而非论述，读者收藏动机强；每类模板内置安全刹车（bug 模板先写「Do not change code yet」、改库模板「Do nothing until I approve」），把权限意识藏进可复制文本。
+   可以直接借的一招：给一套带字段名的填空模板（Goal/People/Rules/Done when），并在模板里预埋一句刹车指令，读者复制即用、转发即收藏。
+   链接：https://zolosophy.com/guides/prompts-for-coding/
 
-7. **Darius 转述 AWS 案例：WEX 给约 6,500 名员工及其 agent 跑共享 MCP 网关**
-   https://www.darius.wiki/en/daily/2026-12-29/wex-agentcore-mcp-gateway/
-   讲了什么：支付公司 WEX 为约 6,500 名员工及其 agent 跑共享 MCP 网关，90 天处理约 1,420 万次 MCP 请求、约 99.4 万次工具调用，网关系统错误为零、客户端错误约 2.6%，每次调用都绑定到具体人的 Okta 身份和权限。
-   为什么有效：生产级数字先行（请求量、错误率、20+ 网关覆盖的系统名单），最后只提炼一条最可复用的经验——策略先开 log-only 模式，看清会拦什么再真正拦截。
-   可以直接借的一招：转述大厂案例时别堆架构图，抓一组规模数字加一条「小团队今天能抄」的动作（如先 log-only、先只接两三个最常用工具）。
+7. **Abdelkhalek Boudofi《ChatGPT Prompt Engineering Playbook: Frameworks & Shortcuts》（2026-12-31）**
+   讲了什么：四段式生产 prompt 公式 R-C-F-V（Role & Audience / Context & Source Material / Format & Constraints / Verification Rubric），加 7 个自学导师 prompt 模式和 12 个方括号快捷指令（如 [RED-TEAM]、[CUT 30%]、[PRE-MORTEM]），示例里要求缺数据时写 [VERIFY] 不许猜。
+   为什么有效：把零散技巧打包成「公式+清单+快捷指令」三层可收藏结构，数字标题给足确定性；[VERIFY] 占位符把防幻觉变成可执行动作，比喊「不要编造」有用。
+   可以直接借的一招：给常用指令起方括号短名攒成清单发帖，读者会当工具表收藏；模板里留 [VERIFY] 式占位，示范如何逼模型承认缺数据。
+   链接：https://ceptice.com/articles/chatgpt-prompt-engineering-frameworks-and-shortcuts
